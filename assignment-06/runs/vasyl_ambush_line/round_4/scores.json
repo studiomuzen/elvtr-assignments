@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 7,
+      "reason": "Vasyl addresses «Командире» and the battalion is implied, but neither Likhtar nor the Lanterns appears; acceptable in a single line, yet nothing positively identifies the unit."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "No higher command appears in the line, so Regiment is not needed and nothing is violated."
+    },
+    {
+      "rule": "R3",
+      "score": 8,
+      "reason": "No 'Guards' or 'Separate'. The unit is not named at all, so there is no plain naming, but nothing is wrong."
+    },
+    {
+      "rule": "R4",
+      "score": 9,
+      "reason": "The motto is absent and no slogan replaces it; the line is plain."
+    },
+    {
+      "rule": "R5",
+      "score": "n/a",
+      "reason": "Sparrow does not speak in this task; only Vasyl does."
+    },
+    {
+      "rule": "R6",
+      "score": 8,
+      "reason": "Calls the player 'commander', is level and dry, and uses a mine-foreman word ('зміну'/'shift'), with no heroics. Ukrainian count is 7 words (Командире, броня на мостах, Протитанкові почали зміну), which is within 3-9. The humour is very faint: it is more of a metaphor than grim irony, and the line is a split into two sentences."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only neutral word 'броня'/'armour'; no insults, which is allowed and correctly placed."
+    },
+    {
+      "rule": "R8",
+      "score": 9,
+      "reason": "Plain, concrete, no gloating, gore or heroics, no civilians. 'Started their shift' is a mild, unflorid metaphor for opening fire."
+    },
+    {
+      "rule": "R9",
+      "score": 6,
+      "reason": "'On the bridges' follows the task's wording but names no place; Soborny Bridge or the Skhidna road would be more precise, and the plural 'bridges' is only as given. Generic where a place could be used."
+    },
+    {
+      "rule": "R10",
+      "score": 8,
+      "reason": "No weapons named, so nothing invented; 'armour' is generic but matches the task. Cannot earn 9-10 since no listed weapon is correctly attributed."
+    },
+    {
+      "rule": "R11",
+      "score": 6,
+      "reason": "Short and plain, facts in a who-where order. But Vasyl speaks to the commander in person-to-person terms with no call sign opening or 'Over'/'out'; a line from the deputy commander may not need one, yet the radio form is not shown."
+    },
+    {
+      "rule": "R12",
+      "score": 8,
+      "reason": "English subtitle is 12 words, fine for an alert-type line that is 'as short as the line allows'; it is slightly long for an 8-9 word alert limit (12 words versus 8-9)."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "States 'Tense (day 5)', which is correct for day 5, and the delivery note (level, dry, quick pace, edge in the clipped phrasing, no shout) matches urgency as pace and edge, not volume."
+    },
+    {
+      "rule": "R14",
+      "score": 8,
+      "reason": "Ukrainian line and English subtitle pair one to one in the requested format. «Командире»/'Commander' is correct. There are no call signs to check, and the single line fits a one-to-one pair; the subtitle is in italics, a small format point."
+    },
+    {
+      "rule": "R15",
+      "score": 9,
+      "reason": "Uses only the facts given: armour on the bridges, anti-tank teams opening fire. Nothing invented and no promise; it states the situation rather than giving an order, though it offers no advice."
+    }
+  ],
+  "overall": 8.0,
+  "rules_counted": 13,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

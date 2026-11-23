@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 9,
+      "reason": "Opens with «Ліхтар, це Горобець» / \"Likhtar, this is Sparrow\", so the battalion is addressed by its correct call sign."
+    },
+    {
+      "rule": "R2",
+      "score": 7,
+      "reason": "Regiment is not needed in this report and the number is never spoken, so there is no violation. Nothing positive to credit either."
+    },
+    {
+      "rule": "R3",
+      "score": 8,
+      "reason": "No \"Guards\" or \"Separate\". The unit appears only as Likhtar, in plain terms."
+    },
+    {
+      "rule": "R4",
+      "score": 7,
+      "reason": "The motto is absent and no slogan replaces it. Nothing further to credit."
+    },
+    {
+      "rule": "R5",
+      "score": 8,
+      "reason": "Call sign, numbers and \"Sparrow out\" are all present, and the tone is clipped and factual. The dry edge lives only in the delivery note, since the words themselves are flat. The report also leads with jamming instead of times or numbers."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "Vasyl does not speak in this task."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only neutral words are used («Противник», \"Enemy\"). No insults appear."
+    },
+    {
+      "rule": "R8",
+      "score": 9,
+      "reason": "Plain, concrete, no gloating, gore or civilians, and no purple prose."
+    },
+    {
+      "rule": "R9",
+      "score": 6,
+      "reason": "\"The east road\" / «східній дорозі» follows the task wording but is generic. The Skhidna road is not named, and the east bank or forward trench is not mentioned."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "BMP-3M, T-72B3, Tunguska and EW truck are all on the list and correctly attributed to the enemy."
+    },
+    {
+      "rule": "R11",
+      "score": 8,
+      "reason": "Caller first, facts in order, and it closes with «кінець зв'язку» / \"out\", which is correct because no reply is expected. The column line is a long list, though it reads as a plain list."
+    },
+    {
+      "rule": "R12",
+      "score": 7,
+      "reason": "The English subtitle runs about 42 words against the task's cap of 40, roughly 5% over the 10 to 15 second target."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "Level is stated as tense for day 4. The delivery note puts urgency in pace and edge (\"fast, clipped and level... no raised voice\") and the words stay plain."
+    },
+    {
+      "rule": "R14",
+      "score": 8,
+      "reason": "Ukrainian and English are paired, with correct call-sign forms (Горобець/Sparrow, Ліхтар/Likhtar). Line 1 is split into three English sentences against two Ukrainian ones, so it is not strictly one to one."
+    },
+    {
+      "rule": "R15",
+      "score": 8,
+      "reason": "All the given units, counts and the barrage are used and nothing is invented. The Ukrainian «майже всю дальність» (almost all range) is stronger than the given \"most of their range\", a small precision slip."
+    }
+  ],
+  "overall": 8.0,
+  "rules_counted": 14,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

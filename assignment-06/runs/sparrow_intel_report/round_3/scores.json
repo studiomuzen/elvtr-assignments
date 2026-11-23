@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 9,
+      "reason": "Opens \"Ліхтар, це Горобець\" / \"Likhtar, this is Sparrow\", so the battalion is addressed correctly by call sign."
+    },
+    {
+      "rule": "R2",
+      "score": 7,
+      "reason": "Higher command does not appear, so there is no violation. The rubric caps this at 6-8 because \"Regiment\" is not used."
+    },
+    {
+      "rule": "R3",
+      "score": 9,
+      "reason": "No \"Guards\" or \"Separate\"; the unit is addressed plainly as Likhtar."
+    },
+    {
+      "rule": "R4",
+      "score": 8,
+      "reason": "The motto is absent and no slogan replaces it. Nothing positive is required by this rule, so 8."
+    },
+    {
+      "rule": "R5",
+      "score": 8,
+      "reason": "Call sign, time first, numbers, and \"Sparrow out\" are all present and the delivery is clipped and factual. The dry edge exists only in the delivery note; the words themselves, such as \"Barrage before the advance\", are flat, with no dry phrasing."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "Vasyl does not speak in this task; only Sparrow does."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only the neutral \"Противник\" is used. There are no insults, and no nationality word beside a count."
+    },
+    {
+      "rule": "R8",
+      "score": 8,
+      "reason": "Plain, concrete, with no gloating, gore, heroics or civilians. Nothing florid."
+    },
+    {
+      "rule": "R9",
+      "score": 7,
+      "reason": "\"East road\" / \"Східна дорога\" is the task's generic wording, not the lore name Skhidna road, and no forward trench or Sulyna is named. It is not wrong, but it is less precise than the setting allows."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "BMP-3M, T-72B3, Tunguska and EW truck are all on the list and correctly attributed to the enemy."
+    },
+    {
+      "rule": "R11",
+      "score": 9,
+      "reason": "Caller first, then time, then who/where/how many in short lines. It correctly closes with \"Sparrow out\" / «кінець зв'язку» and no Over, since no reply is expected. No filler."
+    },
+    {
+      "rule": "R12",
+      "score": 9,
+      "reason": "The English subtitle is about 35 words (15 + 14 + 6), inside the 40-word cap and the 10-15 second target."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "States \"tense (day 4)\". The delivery note puts urgency in pace and edge (\"Fast, clipped and level... no raised voice\"), and the words stay plain."
+    },
+    {
+      "rule": "R14",
+      "score": 9,
+      "reason": "Ukrainian and English are paired line by line with correct call-sign forms (Ліхтар/Горобець, Likhtar/Sparrow). Small looseness: the Ukrainian «Противник глушить зв'язок» is rendered \"Jamming is up\", which is close but not strictly one to one."
+    },
+    {
+      "rule": "R15",
+      "score": 9,
+      "reason": "Every given fact is used with the exact counts: 7 squads, 2 BMP-3M, 2 T-72B3, 1 Tunguska, 1 EW truck, jamming, drone range, barrage before the advance. Nothing is invented and no tactics or orders are added."
+    }
+  ],
+  "overall": 8.5,
+  "rules_counted": 14,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

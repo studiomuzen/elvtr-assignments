@@ -1,0 +1,37 @@
+[
+  {
+    "task": "vasyl_ambush_line",
+    "scores_by_round": [
+      6.0,
+      7.92,
+      7.71,
+      8.0
+    ],
+    "final_round": 4,
+    "final_overall": 8.0,
+    "stop_reason": "reached 4 rounds"
+  },
+  {
+    "task": "sparrow_intel_report",
+    "scores_by_round": [
+      6.92,
+      8.0,
+      8.5
+    ],
+    "final_round": 3,
+    "final_overall": 8.5,
+    "stop_reason": "overall >= 8.5"
+  },
+  {
+    "task": "day3_briefing",
+    "scores_by_round": [
+      6.21,
+      8.36,
+      8.0,
+      8.71
+    ],
+    "final_round": 4,
+    "final_overall": 8.71,
+    "stop_reason": "overall >= 8.5"
+  }
+]

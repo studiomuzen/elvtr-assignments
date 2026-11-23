@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 8,
+      "reason": "Uses the correct call sign form: «Ліхтарю» (vocative) and 'Likhtar'. Natural and correct, but only the call sign appears; the Lanterns/battalion is not otherwise named, which is fine for one line."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "Higher command (Regiment) does not appear in the line and is not needed."
+    },
+    {
+      "rule": "R3",
+      "score": 8,
+      "reason": "No 'Guards' or 'Separate'. The unit is identified only by call sign, which is plain and fine."
+    },
+    {
+      "rule": "R4",
+      "score": 9,
+      "reason": "Motto not used and no slogan-like substitute; line is a plain report."
+    },
+    {
+      "rule": "R5",
+      "score": "n/a",
+      "reason": "Sparrow does not speak in this task; only Vasyl does."
+    },
+    {
+      "rule": "R6",
+      "score": 5,
+      "reason": "Terse and level, no heroics, no promises. But the Ukrainian line never says «командире» (the draft addresses the player as «Ліхтарю» instead of 'commander'), and the line has no actual dry or ironic humour or mine-foreman word (shift, gallery, roof, tally); the 'foreman' flavour exists only in the delivery note, not in the words. Ukrainian line is about 10 words (Ліхтарю, це Шахтар. Їхня броня на мостах. Групи працюють. Прийом.), over the 3-9 limit."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Neutral wording only: «Їхня броня» ('their armour'). No insults, no nationality words."
+    },
+    {
+      "rule": "R8",
+      "score": 9,
+      "reason": "Plain, concrete, no gloating, gore or heroics, no civilians."
+    },
+    {
+      "rule": "R9",
+      "score": 6,
+      "reason": "'on the bridges' is used, which matches the task's 'road bridges', but nothing places it (no Soborny Bridge, Skhidna road, or forward trench), so the setting is generic where the lore gives precise names."
+    },
+    {
+      "rule": "R10",
+      "score": 8,
+      "reason": "No weapons named, so no violation; 'armour' is generic but matches the task. Cannot earn 9-10 since no weapons are attributed."
+    },
+    {
+      "rule": "R11",
+      "score": 7,
+      "reason": "Caller-first opening 'Likhtar, this is Miner' and 'Over' are used, short and plain. Slight flaw: 'Over' invites a reply at the moment of ambush where no reply is needed ('out' would fit better), and the 'where / how many' order is thin (no count)."
+    },
+    {
+      "rule": "R12",
+      "score": 9,
+      "reason": "English subtitle is 13 words, short as an alert should be and within the task's 'ONE short radio line'. Slightly over the 8-9 word alert ceiling if counted as an alert (13 words incl. call-sign opener), but the opener is call-sign formula so the factual body is 8 words."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "States 'Tense (day 5)', delivery note matches: level, quick pace, edge in clipped phrasing, no shout. Words stay plain."
+    },
+    {
+      "rule": "R14",
+      "score": 8,
+      "reason": "Ukrainian line paired with an English subtitle, line by line, with correct call-sign forms (Шахтар/Miner, Ліхтар/Likhtar). Slight slip: the Ukrainian is one run-on paragraph rather than separate paired lines; and «Ліхтарю» is a vocative rather than the plain call sign form."
+    },
+    {
+      "rule": "R15",
+      "score": 8,
+      "reason": "Uses only the given facts (armour on the bridges, teams firing). Faithful, no invented numbers or units. 'Teams' maps to anti-tank teams. Gives a report, not an order. Does not give any advice from Vasyl, which is optional for a one-line report."
+    }
+  ],
+  "overall": 7.92,
+  "rules_counted": 13,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

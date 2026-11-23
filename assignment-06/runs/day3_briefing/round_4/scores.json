@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 9,
+      "reason": "Opens with «Ліхтар, я Горобець» / \"Likhtar, this is Sparrow\" and addresses the battalion correctly. The battalion is addressed by call sign and not named in full, which is natural for a radio line."
+    },
+    {
+      "rule": "R2",
+      "score": 7,
+      "reason": "Regiment never appears and the number is never spoken, so there is no violation. Higher command is not needed in this briefing, so there is nothing positive to credit."
+    },
+    {
+      "rule": "R3",
+      "score": 9,
+      "reason": "No \"Guards\" or \"Separate\" anywhere. The unit is addressed in plain terms."
+    },
+    {
+      "rule": "R4",
+      "score": 9,
+      "reason": "The motto is absent and no slogan-like line replaces it. The closing is plain: \"Sparrow out.\""
+    },
+    {
+      "rule": "R5",
+      "score": 7,
+      "reason": "Call sign, times and numbers first (\"starts at nine\", \"six infantry squads, two BMP-3Ms\") and the \"Sparrow out\" sign-off are present. The dry edge is weak: \"At least the weather isn't in our way\" reads as a mild silver lining, a little warm for Sparrow. Nothing says where the road is cut."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "Vasyl \"Miner\" does not speak in this task; only Sparrow's briefing is requested."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "The enemy is never named with an insult. The draft says only \"a column\", \"infantry squads\" and the vehicles, which is neutral and correct."
+    },
+    {
+      "rule": "R8",
+      "score": 9,
+      "reason": "Plain, concrete, short sentences with no gloating, gore, heroics or civilians. \"A tank. One.\" is dry and unsentimental."
+    },
+    {
+      "rule": "R9",
+      "score": 9,
+      "reason": "Uses the Skhidna road, the forward trench and the east bank correctly, with the enemy coming from the east. The Sulyna is not named, but nothing is generic or wrong."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "Only the T-72B3 and BMP-3M are named, both on the list and correctly attributed to the enemy. \"BMP-3Ms\" is a trivial plural."
+    },
+    {
+      "rule": "R11",
+      "score": 9,
+      "reason": "Call sign first, then barrage, column and line in who-where-how-many order, and closes with \"out\" (кінець зв'язку) since no reply is expected. Lines are short with no filler. \"At least the weather isn't in our way\" is a small extra."
+    },
+    {
+      "rule": "R12",
+      "score": 9,
+      "reason": "The English subtitle is about 60 words (10 + 20 + 18 + 12), inside the 46 to 69 word range for a 20 to 30 second briefing."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "States \"Tense (day 3)\" and the delivery note fits: brisk, flat and clipped, no raised voice, numbers first. Urgency sits in pace and edge, not in changed words."
+    },
+    {
+      "rule": "R14",
+      "score": 9,
+      "reason": "Each Ukrainian line has a matching English subtitle, one to one. Call signs use the correct forms (Ліхтар/Горобець in Ukrainian, Likhtar/Sparrow in English). Pine/Sosna is not needed."
+    },
+    {
+      "rule": "R15",
+      "score": 9,
+      "reason": "Every given fact is used and nothing is invented: barrage at nine, column from the east, six squads, two BMP-3M, lead T-72B3, forward trench on the east bank, the night convoy's tank, overcast and dry. No Gepard is mentioned, and Sparrow gives threat only, with no tactical orders. The weather comment is a small editorial addition."
+    }
+  ],
+  "overall": 8.71,
+  "rules_counted": 14,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 6,
+      "reason": "No call sign or unit named at all. The report is addressed to the battalion but never says 'Likhtar'; nothing is wrong, but the rule asks for a positive identification where natural."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "Higher command (Regiment) does not appear and is not needed in this report."
+    },
+    {
+      "rule": "R3",
+      "score": 7,
+      "reason": "No 'Guards' or 'Separate'. The unit is not named, so there is no plain naming to reward, which caps the score at 7."
+    },
+    {
+      "rule": "R4",
+      "score": 7,
+      "reason": "The motto is not used and no slogan replaces it. Absence of a violation, so the score stays in the 6-8 band."
+    },
+    {
+      "rule": "R5",
+      "score": 4,
+      "reason": "Clipped, with facts and numbers, but it has no 'Likhtar, this is Sparrow.' opening, no 'Sparrow out.' closing and no dry edge. The 'Sparrow:' label is only a script tag, not spoken. The Ukrainian also has no «Горобець» call sign."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "Vasyl does not speak in this task."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only neutral words are used: 'Ворог' / 'Enemy'. There are no insults and no nationality words."
+    },
+    {
+      "rule": "R8",
+      "score": 9,
+      "reason": "Plain, concrete and grounded, with no gloating, gore or civilians."
+    },
+    {
+      "rule": "R9",
+      "score": 6,
+      "reason": "'Східна дорога' / 'East road' is generic. The lore name is the Skhidna road, which would have been more precise. The task itself says 'east road', so the slip is small."
+    },
+    {
+      "rule": "R10",
+      "score": 8,
+      "reason": "BMP-3M, T-72B3, Tunguska and EW truck are all in the list and correctly attributed. Small flaw: the Ukrainian «Тунгуска» in the vehicle list is fine, but the subtitle 'Tunguska' is used as given."
+    },
+    {
+      "rule": "R11",
+      "score": 4,
+      "reason": "Brief, but there is no call-sign opening ('Likhtar, this is Sparrow.') and no 'Out' («кінець зв'язку»). The fact order is acceptable, but the broadcast framing is missing. The second line, a list of 5 vehicle types, is read as one block."
+    },
+    {
+      "rule": "R12",
+      "score": 9,
+      "reason": "The English subtitle has about 33 words (9 + 16 + 6 + the list counted once), under the 40-word cap and within the 10-15 second target."
+    },
+    {
+      "rule": "R13",
+      "score": 7,
+      "reason": "Day 4 tense is stated and the delivery is clipped without panic. Small flaws: 'High urgency, tense' is a muddled label because tense is not 'high' on the four-level scale, and 'slower and heavier' on the last line slightly leans on tone rather than pace and edge."
+    },
+    {
+      "rule": "R14",
+      "score": 6,
+      "reason": "Line-by-line Ukrainian with English subtitle pairs, one to one. Slips: no call signs appear to check, and the first line's Ukrainian says 'глушить зв'язок' (jamming communications) while the subtitle says 'Enemy jamming is up', a small mismatch with the subtitle. The Ukrainian also does not give the drone fact 'most of their range' exactly, and the pairing is not one to one in wording."
+    },
+    {
+      "rule": "R15",
+      "score": 8,
+      "reason": "All the given facts are used with correct numbers and no invention. Slight drift: the Ukrainian 'глушить зв'язок' means jamming communications, not the generic jamming given in the task."
+    }
+  ],
+  "overall": 6.92,
+  "rules_counted": 13,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

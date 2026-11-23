@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 6,
+      "reason": "Battalion is not named; no Likhtar or Lanterns. Not strictly needed in a one-line alert, but nothing identifies the unit, so no more than 6-8."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "No higher command appears in the line, so Regiment is not needed and nothing is violated."
+    },
+    {
+      "rule": "R3",
+      "score": 8,
+      "reason": "No 'Guards' or 'Separate'. Unit is not named, so there is no plain naming either."
+    },
+    {
+      "rule": "R4",
+      "score": 8,
+      "reason": "Motto is absent and no slogan replaces it. 'Усі групи — вогонь!' is a plain order."
+    },
+    {
+      "rule": "R5",
+      "score": "n/a",
+      "reason": "Sparrow does not speak in this task."
+    },
+    {
+      "rule": "R6",
+      "score": 3,
+      "reason": "Uses 'Командире' correctly and is short. But there is no dry or ironic humour and no mine-foreman flavour (shift, gallery, lamp, roof, tally). 'Усі групи — вогонь!' is an order and shouting, not level, fearless Vasyl. Ukrainian runs about 8 words, which fits, but the character is generic."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "No insults; 'вони' is a neutral word."
+    },
+    {
+      "rule": "R8",
+      "score": 7,
+      "reason": "Plain, no gloating or gore. 'Вони на мосту!' is a bit melodramatic with the exclamation marks, and the delivery note goes theatrical with 'first explosions breaking over the transmission'."
+    },
+    {
+      "rule": "R9",
+      "score": 5,
+      "reason": "Only 'the bridge', which is generic. The task says road bridges, and the lore has the Soborny Bridge and Skhidna road. A place is needed and none is named."
+    },
+    {
+      "rule": "R10",
+      "score": 8,
+      "reason": "No weapons named, so none are invented. 'Fire' is generic but safe."
+    },
+    {
+      "rule": "R11",
+      "score": 4,
+      "reason": "Short, but there is no call sign opening ('Likhtar, this is Miner'), no who-where-how-many, and no Over/out. 'Усі групи — вогонь!' is a shouted command, not radio brevity. The line has only 5 English words after the call to the commander."
+    },
+    {
+      "rule": "R12",
+      "score": 6,
+      "reason": "The task asks for one short line, and 9 English words is short. Still, it carries almost no information, and an alert should be as short as the line allows while remaining useful; it is within bounds but thin."
+    },
+    {
+      "rule": "R13",
+      "score": 2,
+      "reason": "Day 5 is tense, but the draft states 'Peak urgency' and has a shout, which is the alarmed or critical level. The guide says nobody shouts and urgency is pace and edge. 'Rising to a shout' and 'engine noise and explosions' contradict the rule and the day."
+    },
+    {
+      "rule": "R14",
+      "score": 7,
+      "reason": "Ukrainian and English are paired one to one. The English uses 'Commander' and no call signs are needed. The subtitle is italicised, and the Ukrainian is not marked unchecked. No call-sign slips."
+    },
+    {
+      "rule": "R15",
+      "score": 5,
+      "reason": "'Усі групи — вогонь!' is an order and the player is the commander, so it breaks Vasyl-gives-advice. 'Усі групи' also implies a set of groups the task does not specify, though it reflects 'anti-tank teams'. 'Bridge' is singular where the task says 'road bridges'. It uses the ambush fact, but with a small unsupported precision."
+    }
+  ],
+  "overall": 6.0,
+  "rules_counted": 13,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}

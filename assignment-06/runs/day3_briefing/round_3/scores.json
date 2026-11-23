@@ -1,0 +1,82 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 9,
+      "reason": "Opens with «Ліхтар, я Горобець» / 'Likhtar, this is Sparrow.' The battalion is correctly addressed by its call sign."
+    },
+    {
+      "rule": "R2",
+      "score": 7,
+      "reason": "No higher command appears and the regiment number is never spoken. No violation, but 'Regiment' is not used, so this tops out in the 6-8 band."
+    },
+    {
+      "rule": "R3",
+      "score": 8,
+      "reason": "No 'Guards' or 'Separate'. The unit is only named through the call sign."
+    },
+    {
+      "rule": "R4",
+      "score": 9,
+      "reason": "The motto is absent and no slogan replaces it."
+    },
+    {
+      "rule": "R5",
+      "score": 8,
+      "reason": "Call sign, time first ('starts at nine'), numbers, and 'Горобець, кінець зв'язку' / 'Sparrow out' are all present. The dry edge is weak: the Ukrainian joke about permission to fire doesn't match the English 'Nothing to hide behind but the trench itself.'"
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "Vasyl does not speak in this task; only Sparrow delivers the briefing."
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only neutral wording ('column', 'їм'/'them'). No insults, and none in a number line."
+    },
+    {
+      "rule": "R8",
+      "score": 8,
+      "reason": "Plain, concrete, short sentences with no gloating, gore or civilians. 'Nothing to hide behind but the trench itself' is slightly editorial but not florid."
+    },
+    {
+      "rule": "R9",
+      "score": 9,
+      "reason": "Uses the Skhidna road, the forward trench and the east bank correctly. The Sulyna is not named, which is acceptable."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "BMP-3M and T-72B3 are both on the list and correctly attributed to the enemy. Our own tank is not given an invented designation."
+    },
+    {
+      "rule": "R11",
+      "score": 8,
+      "reason": "Caller first, then facts in who-where-how-many order, and it closes with 'out'. It has no filler. The final line adds a stray aside, which loosens the brevity."
+    },
+    {
+      "rule": "R12",
+      "score": 10,
+      "reason": "The English subtitle runs about 60 words (10+20+18+12), inside the 46-69 word range for a 20-30 second briefing."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "States 'Tense (day 3)' and the delivery note matches: brisk, flat, clipped, no raised voice, with the urgency carried by pace and edge."
+    },
+    {
+      "rule": "R14",
+      "score": 4,
+      "reason": "Line 4 does not pair one to one. The Ukrainian «Їм не потрібна дозвіл на постріл, нам потрібен» means 'They don't need permission to fire, we do', while the subtitle says 'Nothing to hide behind but the trench itself.' The Ukrainian also has a gender error («потрібна дозвіл»). The call-sign forms are otherwise correct."
+    },
+    {
+      "rule": "R15",
+      "score": 5,
+      "reason": "The key facts are all present: barrage at nine, six squads, two BMP-3M, T-72B3 leading, forward trench on the east bank, one tank from the night convoy, overcast and dry. But the Ukrainian line about permission to fire invents a mechanic the day does not give, and the English 'nothing to hide behind' is also unsupported. The Gepard is correctly omitted."
+    }
+  ],
+  "overall": 8.0,
+  "rules_counted": 14,
+  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+}
