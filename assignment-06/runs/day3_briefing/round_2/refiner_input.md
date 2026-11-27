@@ -38,55 +38,36 @@ TASK
 Day 3, called 'Guns from nine' (tense). Write the spoken morning briefing, 20 to 30 seconds, by the battalion's intelligence officer Sparrow. Facts: the enemy barrage starts at nine; afterwards a column comes from the east along the main road: six infantry squads, two BMP-3M and their first tank, a T-72B3; our line is the forward trench on the east bank; the night convoy brought us a tank of our own. Weather overcast and dry. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-**DAY 3: "GUNS FROM NINE"**
+**SPARROW – Day 3: "Guns from nine"**
 
-**SPARROW:**
-Увага всім. Розвідка. Рівно о дев'ятій ворог почне обстріл.
+«Увага всім. Говорить Горобець. День третій.»
+*Attention, everyone. Sparrow speaking. Day three.*
 
-*Attention, everyone. Intelligence. At nine sharp, the enemy opens fire.*
+«О дев'ятій починається обстріл. Гармати заговорять рівно о дев'ятій.»
+*The barrage begins at nine. The guns will open at nine sharp.*
 
-**SPARROW:**
-Після обстрілу колона піде зі сходу по головній дорозі.
+«Після обстрілу зі сходу головною дорогою піде колона: шість піхотних відділень, дві БМП-3М і їхній перший танк, Т-72Б3.»
+*After the barrage, a column comes from the east along the main road: six infantry squads, two BMP-3Ms, and their first tank, a T-72B3.*
 
-*After the barrage, a column advances from the east along the main road.*
+«Наша лінія: передова траншея на східному березі. Ми її тримаємо.»
+*Our line is the forward trench on the east bank. We hold it.*
 
-**SPARROW:**
-Шість піхотних відділень, дві БМП-3М і їхній перший танк, Т-72Б3.
+«Нічний конвой привіз нам власний танк. Тепер ми теж маємо чим відповісти.»
+*The night convoy brought us a tank of our own. Now we have something to answer with.*
 
-*Six infantry squads, two BMP-3Ms, and their first tank, a T-72B3.*
+«Погода: хмарно, без опадів. По місцях. Це все.»
+*Weather: overcast, dry. To your positions. That's all.*
 
-**SPARROW:**
-Наша лінія: передовий окоп на східному березі. Тримаємо його.
-
-*Our line: the forward trench on the east bank. We hold it.*
-
-**SPARROW:**
-Нічна колона привезла нам власний танк. Він з нами.
-
-*The night convoy brought us a tank of our own. It's with us.*
-
-**SPARROW:**
-Небо похмуре, сухо. Бачимо далеко, і нас теж бачать. Не підведіть голови.
-
-*Overcast and dry. We see far, and they see us too. Keep your heads down.*
-
-**SPARROW:**
-Дев'ята година. Готуйтесь.
-
-*Nine o'clock. Get ready.*
-
-**Delivery:** High urgency, controlled tension. Sparrow speaks low and fast, clipped, with no wasted words. A slight pause before "Т-72Б3" to weigh the threat, then steadier and firmer on "Тримаємо його" and the news of our tank. Final line dropped almost to a murmur.
+Delivery: High urgency, controlled tension. Low, clipped and steady, with no panic. A hard stop after "at nine sharp" and on the column's composition, slightly slower on "We hold it," and a flat, final tone on the last line.
 
 REASONS (rules scored under 9)
-- R1 (score 3): The battalion is never identified. There is no "Likhtar" or "Lanterns", only "Attention, everyone", "Our line" and "us".
-- R2 (score 6): Regiment is not mentioned and the number is not spoken, so there is no violation. Regiment is never used where higher command could have appeared, so this does not reach the top band.
-- R3 (score 7): No "Guards" or "Separate". The unit is named only loosely as "our line" and "us", so this is a clean pass with no plain unit name.
-- R4 (score 8): The motto is not used and there is no replacement slogan. "We hold it" is a mild rallying line but not a slogan.
-- R5 (score 4): The opening is "Attention, everyone. Intelligence." instead of "Likhtar, this is Sparrow.", and there is no "Sparrow out". The facts are clipped, but the dry edge is thin, and "We hold it", "Get ready" and "Keep your heads down" drift into exhortation. The Ukrainian «Не підведіть голови» is also an odd or incorrect phrasing.
-- R8 (score 8): Plain, concrete and grounded, with no gloating, gore or civilians. "We see far, and they see us too" is slightly editorial but not florid.
-- R9 (score 6): "Forward trench on the east bank" is correct, but "the main road" is generic where the lore name is "Skhidna road". The Sulyna is not named.
-- R11 (score 4): No callsign opening: it starts with "Attention, everyone". There is no "Over" or "out". The order of facts is reasonable, but the closing lines ("Nine o'clock. Get ready.") are filler.
-- R12 (score 6): The English subtitle runs to about 78 words against a limit of 46 to 69 for a 20 to 30 second briefing, roughly 13% over.
-- R13 (score 4): Day 3 is tense, but the delivery note says "High urgency", which names the wrong level. "Low and fast" and "almost a murmur" are pace-based, but the stated level does not match the day.
-- R14 (score 6): Ukrainian and English are paired line by line, but no call signs appear in either language. The format is otherwise fine, but the paired call-sign forms are never shown.
-- R15 (score 7): All given facts are used (barrage at nine, six squads, two BMP-3M, T-72B3, forward trench, convoy tank, overcast and dry) and the Gepard is not mentioned. Minor additions: "they see us too" is an inference, and "We hold it" and "Get ready" are orders or tactics from Sparrow rather than threat only.
+- R1 (score 6): Sparrow is named but the battalion is never addressed as Likhtar or the Lanterns. The opening is «Увага всім. Говорить Горобець.», so the unit is only implied by "Our line".
+- R3 (score 8): No "Guards" or "Separate". The unit is referred to in plain terms ("We hold it"), though it is not named.
+- R4 (score 8): The motto is not used and there is no slogan in its place. "Now we have something to answer with" is mildly morale-flavoured but is not a motto paraphrase.
+- R5 (score 5): Clipped, with times and numbers, but it does not open with "Likhtar, this is Sparrow." (it uses "Attention, everyone. Sparrow speaking.") and has no "Sparrow out." (it ends "That's all."). There is little dry edge, and "Now we have something to answer with" is mildly upbeat. Sparrow says where the road is cut, but here she gives no real threat framing beyond the facts.
+- R8 (score 8): Plain and grounded with no gloating, gore or civilians. "Now we have something to answer with" leans slightly towards reassurance, and "The guns will open" is a minor flourish.
+- R9 (score 6): Uses the forward trench on the east bank correctly. It says "the main road" instead of the Skhidna road, and the Sulyna and Bilokamin are not named. This is generic where the lore name is available.
+- R11 (score 5): No "Likhtar, this is Sparrow." callsign opening and no "out". Filler such as "Attention, everyone", "Day three", "Це все" and the redundant repeat "The barrage begins at nine. The guns will open at nine sharp." works against brevity, and the facts are not ordered who/where/how many.
+- R13 (score 6): The level is stated as "High urgency", but day 3 is tense, not high or alarmed. The delivery note is detailed and suits a no-panic delivery, but the level label is wrong.
+- R14 (score 7): Ukrainian and English are paired line by line. The call sign is correct in both languages (Горобець / Sparrow), but Likhtar is absent from both.
+- R15 (score 7): All given facts are used correctly (nine o'clock barrage, six squads, two BMP-3M, T-72B3, forward trench, convoy tank, overcast and dry), with no Gepard. The line "Now we have something to answer with" adds an interpretation, and "Ми її тримаємо" is an assertion beyond the facts. No tactics advice is given, which is acceptable.

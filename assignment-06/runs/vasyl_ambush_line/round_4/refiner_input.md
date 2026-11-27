@@ -38,20 +38,17 @@ TASK
 Day 5 (tense). Enemy armour has just driven past the forward trench onto the road bridges and our anti-tank teams are about to open fire from ambush. Write ONE short radio line spoken by Vasyl, the battalion's deputy commander, to the player, the battalion commander, at the moment the ambush springs. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-Командире, їхня броня на мостах. Зміна почалась.
+Ліхтар, це Шахтар. Командире, броня в галереї. Підпирайте дах.
 
-*Commander, their armour is on the bridges. The shift has started.*
+*Likhtar, this is Miner. Commander, armour in the gallery. Hold the roof.*
 
-Delivery: Tense (day 5); level and dry, a foreman announcing the start of a shift. Pace is quick and the edge is in the clipped phrasing. No shout, no sound effects.
+Delivery: Tense (day 5). Vasyl speaks at an even, quick pace, level and dry, with a slight edge on "галереї". No raised voice.
 
 REASONS (rules scored under 9)
-- R1 (score 7): No unit name or call sign appears in the line. It is a short Vasyl line to the commander, so none is strictly needed, but nothing identifies the Lanterns or Likhtar.
-- R2 (score 6): Higher command does not appear and there is no violation. Regiment is not needed, so this is capped at the 6-8 band.
-- R3 (score 8): No 'Guards' or 'Separate'. The unit is not named at all, so there is no plain-terms naming to reward.
-- R4 (score 8): No motto and no slogan. 'The shift has started' is a foreman's phrase, not a paraphrase of the motto.
-- R6 (score 8): Uses 'Командире' / 'Commander' and a mine-foreman word ('Зміна' / 'shift'), and the line is short, level and without heroics. The Ukrainian is 6 words, within the 3-9 range. The irony is mild: 'The shift has started' is dry, but the humour is thin. No fear, no promise, no football words.
-- R9 (score 6): 'on the bridges' matches the task but names no place. The task says 'road bridges' and the forward trench, and the line could have used the Sulyna or the Soborny Bridge. The generic wording is acceptable but not precise.
-- R10 (score 7): 'Armour' is a generic term and no weapon is named. This is allowed, but it does not show precise weapon naming.
-- R11 (score 6): The line is brief and plain, with who and where in order. But it is addressed to the commander with no 'Over' or 'out'. That fits an in-battle alert from an officer beside the player, but the radio form is thin.
-- R14 (score 8): Ukrainian line paired one to one with an English subtitle. No call signs appear, so the forms cannot be checked. The format is correct.
-- R15 (score 8): Uses only the facts given: armour on the bridges and the ambush starting. Nothing invented, and no numbers or units added. The line does not say the anti-tank teams are firing, which is the key moment of the task. It is advice-neutral and gives no order.
+- R6 (score 8): Short, level, dry, with mine-foreman words ("gallery", "roof") and "Commander". Ukrainian body is 5 words, within 3-9. Minor misses: the humour is thin, no real irony or chuckle. "Підпирайте дах" is close to an order rather than dry advice.
+- R8 (score 8): Plain, grounded, no gloating or gore. The "gallery" metaphor is slightly figurative but fits Vasyl's mine idiom.
+- R9 (score 5): The setting is only implied through the "gallery" metaphor. No place is named (bridge, Skhidna road, forward trench), so the ambush location is not conveyed. It is generic where the task implies a place.
+- R11 (score 7): Caller first and brief, with no filler. But after the call sign there is no who-where-how-many fact (no count, no location). No "Over" or "out", which is arguably fine for a no-reply line, but the sign-off is not marked.
+- R12 (score 8): The task asks for ONE short line, and the guide says an alert is as short as the line allows. The English subtitle is 12 words, short, but the call-sign opener plus two sentences is slightly more than a minimal alert.
+- R14 (score 8): Ukrainian line and English subtitle are paired, with correct call-sign forms (Ліхтар/Likhtar, Шахтар/Miner). Minor slip: the subtitle is rendered with italics and the Ukrainian is not marked as unchecked; "Hold the roof" is a loose match for «Підпирайте дах» (literally "prop up the roof").
+- R15 (score 6): Uses only given facts (armour, ambush) and invents no numbers or units. But it is thin: it omits that the armour is on the road bridges and that anti-tank teams are firing. "Armour in the gallery" is metaphor, and "Hold the roof" gives an instruction rather than clear advice tied to the ambush.

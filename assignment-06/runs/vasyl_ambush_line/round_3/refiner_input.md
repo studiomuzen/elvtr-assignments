@@ -38,18 +38,17 @@ TASK
 Day 5 (tense). Enemy armour has just driven past the forward trench onto the road bridges and our anti-tank teams are about to open fire from ambush. Write ONE short radio line spoken by Vasyl, the battalion's deputy commander, to the player, the battalion commander, at the moment the ambush springs. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-Ліхтарю, це Шахтар. Їхня броня на мостах. Групи працюють. Прийом.
+Ліхтарю, це Шахтар. Броня на мосту. Вони самі зайшли в галерею.
 
-*Likhtar, this is Miner. Their armour is on the bridges. Teams are firing. Over.*
+*Likhtar, this is Miner. Armour on the bridge. They walked into the gallery themselves.*
 
-Delivery: Tense (day 5); level and dry, a foreman reporting a shift change. Pace is quick and the edge is in the clipped phrasing. No shout, no sound effects.
+Delivery: Tense (day 5). Vasyl speaks at an even, quick pace, level and dry, with a slight edge on "галерею". No raised voice.
 
 REASONS (rules scored under 9)
-- R1 (score 8): Uses the correct call sign form: «Ліхтарю» (vocative) and 'Likhtar'. Natural and correct, but only the call sign appears; the Lanterns/battalion is not otherwise named, which is fine for one line.
-- R3 (score 8): No 'Guards' or 'Separate'. The unit is identified only by call sign, which is plain and fine.
-- R6 (score 5): Terse and level, no heroics, no promises. But the Ukrainian line never says «командире» (the draft addresses the player as «Ліхтарю» instead of 'commander'), and the line has no actual dry or ironic humour or mine-foreman word (shift, gallery, roof, tally); the 'foreman' flavour exists only in the delivery note, not in the words. Ukrainian line is about 10 words (Ліхтарю, це Шахтар. Їхня броня на мостах. Групи працюють. Прийом.), over the 3-9 limit.
-- R9 (score 6): 'on the bridges' is used, which matches the task's 'road bridges', but nothing places it (no Soborny Bridge, Skhidna road, or forward trench), so the setting is generic where the lore gives precise names.
-- R10 (score 8): No weapons named, so no violation; 'armour' is generic but matches the task. Cannot earn 9-10 since no weapons are attributed.
-- R11 (score 7): Caller-first opening 'Likhtar, this is Miner' and 'Over' are used, short and plain. Slight flaw: 'Over' invites a reply at the moment of ambush where no reply is needed ('out' would fit better), and the 'where / how many' order is thin (no count).
-- R14 (score 8): Ukrainian line paired with an English subtitle, line by line, with correct call-sign forms (Шахтар/Miner, Ліхтар/Likhtar). Slight slip: the Ukrainian is one run-on paragraph rather than separate paired lines; and «Ліхтарю» is a vocative rather than the plain call sign form.
-- R15 (score 8): Uses only the given facts (armour on the bridges, teams firing). Faithful, no invented numbers or units. 'Teams' maps to anti-tank teams. Gives a report, not an order. Does not give any advice from Vasyl, which is optional for a one-line report.
+- R1 (score 8): Uses 'Likhtar' correctly as the battalion call sign; natural and correct, though the vocative «Ліхтарю» is slightly unusual and the Lanterns are not otherwise named.
+- R6 (score 6): Dry mine-foreman humour ('gallery') about the attackers' trouble, short and level, no fear. But he does not say 'commander' (uses the call sign instead), and the Ukrainian line is about 11 words, over the 3-9 limit.
+- R9 (score 6): 'on the bridge' fits the road bridges, but it is generic: it does not name the Soborny Bridge or Skhidna road where a place would add precision.
+- R11 (score 7): Caller first with 'Likhtar, this is Miner' and short facts, but no 'Over' or 'out' ending, and the line is a bit long for an alert (Armour on the bridge. They walked into the gallery themselves = about 9 words after the callsign opening).
+- R12 (score 6): The task asks for one short radio line; about 18 English words including the call sign opening, which is longer than an alert should be (8-9 words) — a modest overrun.
+- R14 (score 8): Ukrainian line with matching English subtitle, correct call sign forms (Ліхтар/Likhtar, Шахтар/Miner); one-to-one pairing is clean, though the Ukrainian vocative «Ліхтарю» is a small form slip versus the 'Ліхтар' call sign form.
+- R15 (score 8): Uses only given facts (armour on the bridge, ambush); nothing invented. Does not mention the anti-tank teams, and 'walked into the gallery' is metaphor rather than a fact, a minor miss.

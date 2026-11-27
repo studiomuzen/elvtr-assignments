@@ -1,5 +1,5 @@
-Ліхтарю, це Шахтар. Їхня броня на мостах. Групи працюють. Прийом.
+Ліхтарю, це Шахтар. Броня на мосту. Вони самі зайшли в галерею.
 
-*Likhtar, this is Miner. Their armour is on the bridges. Teams are firing. Over.*
+*Likhtar, this is Miner. Armour on the bridge. They walked into the gallery themselves.*
 
-Delivery: Tense (day 5); level and dry, a foreman reporting a shift change. Pace is quick and the edge is in the clipped phrasing. No shout, no sound effects.
+Delivery: Tense (day 5). Vasyl speaks at an even, quick pace, level and dry, with a slight edge on "галерею". No raised voice.

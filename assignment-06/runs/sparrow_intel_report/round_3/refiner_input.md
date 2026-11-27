@@ -38,24 +38,20 @@ TASK
 Day 4 (tense), 07:30. Write a short spoken intelligence report (about 10 to 15 seconds, at most 40 English words) from the battalion's intelligence officer Sparrow to the battalion. Facts: enemy jamming is up and our drones have lost most of their range; the enemy column on the east road has seven infantry squads, two BMP-3M, two T-72B3, one Tunguska and one EW truck; a barrage is expected before the advance. Give only these facts. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-**Sparrow:** Ліхтар, це Горобець. Противник глушить наші дрони, вони втратили майже всю дальність.
-*Likhtar, this is Sparrow. Enemy jamming is up. Our drones have lost most of their range.*
+«Ліхтар, я Горобець. Сьома тридцять. Ворожий РЕБ працює, наші дрони втратили майже всю дальність.»
+*Likhtar, this is Sparrow. 07:30. Enemy jamming is up; our drones have lost most of their range.*
 
-**Sparrow:** Колона на східній дорозі: сім піхотних відділень, дві БМП-3М, два Т-72Б3, одна «Тунгуска», одна машина РЕБ.
-*The column on the east road: seven infantry squads, two BMP-3M, two T-72B3, one Tunguska, one EW truck.*
+«Східна дорога: сім піхотних відділень, дві БМП-3М, два Т-72Б3, одна «Тунгуска», одна машина РЕБ.»
+*East road: seven infantry squads, two BMP-3M, two T-72B3, one Tunguska, one EW truck.*
 
-**Sparrow:** Перед наступом очікуйте обстріл. Горобець, кінець зв'язку.
+«Перед наступом чекайте обстріл. Горобець, кінець зв'язку.»
 *Expect a barrage before the advance. Sparrow out.*
 
-Delivery: Level: tense (day 4). Fast, clipped and level, with a dry edge and no raised voice. A short pause before the column count, then the numbers are read steadily, in order, one type at a time.
+Delivery: Tense (day 4). Clipped and flat, times and numbers first, a dry edge, with a steady pace and no raised voice.
 
 REASONS (rules scored under 9)
-- R2 (score 7): Regiment is not needed in this report and the number is never spoken, so there is no violation. Nothing positive to credit either.
-- R3 (score 8): No "Guards" or "Separate". The unit appears only as Likhtar, in plain terms.
-- R4 (score 7): The motto is absent and no slogan replaces it. Nothing further to credit.
-- R5 (score 8): Call sign, numbers and "Sparrow out" are all present, and the tone is clipped and factual. The dry edge lives only in the delivery note, since the words themselves are flat. The report also leads with jamming instead of times or numbers.
-- R9 (score 6): "The east road" / «східній дорозі» follows the task wording but is generic. The Skhidna road is not named, and the east bank or forward trench is not mentioned.
-- R11 (score 8): Caller first, facts in order, and it closes with «кінець зв'язку» / "out", which is correct because no reply is expected. The column line is a long list, though it reads as a plain list.
-- R12 (score 7): The English subtitle runs about 42 words against the task's cap of 40, roughly 5% over the 10 to 15 second target.
-- R14 (score 8): Ukrainian and English are paired, with correct call-sign forms (Горобець/Sparrow, Ліхтар/Likhtar). Line 1 is split into three English sentences against two Ukrainian ones, so it is not strictly one to one.
-- R15 (score 8): All the given units, counts and the barrage are used and nothing is invented. The Ukrainian «майже всю дальність» (almost all range) is stronger than the given "most of their range", a small precision slip.
+- R5 (score 8): Call sign, time first, numbers, and "Sparrow out" are all present. The dry edge is thin: the only flavour is the flat delivery note, and the text itself has none.
+- R9 (score 6): Uses "East road" / «Східна дорога», which is generic. The lore name is the Skhidna road, and the task itself says "east road", so the slip is small. No place is named precisely (no forward trench, Sulyna or bridge).
+- R11 (score 7): Caller first, then facts, with a correct "out" and no filler. But "Sparrow out" closes a report to the battalion, and the first line adds the time before the facts, which is fine. Minor: «Горобець, кінець зв'язку» follows the guide. The slip is the extra line break: three lines for a 10-15 second report is slightly long for a brief.
+- R12 (score 7): English subtitle word count is about 41-43 ("Likhtar, this is Sparrow. 07:30. Enemy jamming is up; our drones have lost most of their range." ≈ 17; "East road: seven infantry squads, two BMP-3M, two T-72B3, one Tunguska, one EW truck." ≈ 14; "Expect a barrage before the advance. Sparrow out." ≈ 8). Total ≈ 39-40, which is at or just inside the 40-word cap, but it sits at the upper edge.
+- R14 (score 8): Ukrainian lines paired one to one with English subtitles and correct call signs (Ліхтар, Горобець / Likhtar, Sparrow). Slip: the Ukrainian «Східна дорога» and the unchecked Ukrainian is not marked as such; Ukrainian line 1 holds two sentences while the subtitle holds three, so the pairing is not strictly one to one.

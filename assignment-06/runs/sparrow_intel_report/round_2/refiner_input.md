@@ -38,25 +38,24 @@ TASK
 Day 4 (tense), 07:30. Write a short spoken intelligence report (about 10 to 15 seconds, at most 40 English words) from the battalion's intelligence officer Sparrow to the battalion. Facts: enemy jamming is up and our drones have lost most of their range; the enemy column on the east road has seven infantry squads, two BMP-3M, two T-72B3, one Tunguska and one EW truck; a barrage is expected before the advance. Give only these facts. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-**Sparrow:** Ворог глушить зв'язок. Наші дрони втратили майже всю дальність.
-*Enemy jamming is up. Our drones have lost most of their range.*
+«Горобець на зв'язку. Ворожий РЕБ працює, наші дрони втратили майже всю дальність.»
+*Sparrow here. Enemy jamming is up; our drones have lost most of their range.*
 
-**Sparrow:** Східна дорога: сім піхотних відділень, дві БМП-3М, два Т-72Б3, одна «Тунгуска», одна машина РЕБ.
+«Східна дорога: сім піхотних відділень, дві БМП-3М, два Т-72Б3, одна «Тунгуска», одна машина РЕБ.»
 *East road: seven infantry squads, two BMP-3M, two T-72B3, one Tunguska, one EW truck.*
 
-**Sparrow:** Перед наступом очікуйте обстріл.
+«Перед наступом чекайте обстріл.»
 *Expect a barrage before the advance.*
 
-Delivery: High urgency, tense. Low, clipped and controlled, with no panic. A short pause before the vehicle list, which is read steadily as a count. The last line is slower and heavier.
+Delivery: High urgency. Low, tight, and clipped, with a controlled pace and slight static on the line. Each unit count is stressed, and a short beat of silence comes before the final line.
 
 REASONS (rules scored under 9)
-- R1 (score 6): No call sign or unit named at all. The report is addressed to the battalion but never says 'Likhtar'; nothing is wrong, but the rule asks for a positive identification where natural.
-- R3 (score 7): No 'Guards' or 'Separate'. The unit is not named, so there is no plain naming to reward, which caps the score at 7.
-- R4 (score 7): The motto is not used and no slogan replaces it. Absence of a violation, so the score stays in the 6-8 band.
-- R5 (score 4): Clipped, with facts and numbers, but it has no 'Likhtar, this is Sparrow.' opening, no 'Sparrow out.' closing and no dry edge. The 'Sparrow:' label is only a script tag, not spoken. The Ukrainian also has no «Горобець» call sign.
-- R9 (score 6): 'Східна дорога' / 'East road' is generic. The lore name is the Skhidna road, which would have been more precise. The task itself says 'east road', so the slip is small.
-- R10 (score 8): BMP-3M, T-72B3, Tunguska and EW truck are all in the list and correctly attributed. Small flaw: the Ukrainian «Тунгуска» in the vehicle list is fine, but the subtitle 'Tunguska' is used as given.
-- R11 (score 4): Brief, but there is no call-sign opening ('Likhtar, this is Sparrow.') and no 'Out' («кінець зв'язку»). The fact order is acceptable, but the broadcast framing is missing. The second line, a list of 5 vehicle types, is read as one block.
-- R13 (score 7): Day 4 tense is stated and the delivery is clipped without panic. Small flaws: 'High urgency, tense' is a muddled label because tense is not 'high' on the four-level scale, and 'slower and heavier' on the last line slightly leans on tone rather than pace and edge.
-- R14 (score 6): Line-by-line Ukrainian with English subtitle pairs, one to one. Slips: no call signs appear to check, and the first line's Ukrainian says 'глушить зв'язок' (jamming communications) while the subtitle says 'Enemy jamming is up', a small mismatch with the subtitle. The Ukrainian also does not give the drone fact 'most of their range' exactly, and the pairing is not one to one in wording.
-- R15 (score 8): All the given facts are used with correct numbers and no invention. Slight drift: the Ukrainian 'глушить зв'язок' means jamming communications, not the generic jamming given in the task.
+- R1 (score 6): Never addresses the battalion as Likhtar or the Lanterns; opens «Горобець на зв'язку» / "Sparrow here" with no 'Likhtar'. Not wrong, but the unit is not identified where it would be natural.
+- R3 (score 8): No 'Guards' or 'Separate'. The unit is not named at all, so it is plain but not explicit.
+- R4 (score 8): Motto not used and no slogan in its place. Nothing positive to credit beyond absence.
+- R5 (score 5): Clipped and factual, but the opening is "Sparrow here" instead of "Likhtar, this is Sparrow.", there is no "Sparrow out." and no dry edge. Times and numbers are not first: no 07:30 time is given.
+- R9 (score 5): Only "East road" is used; the lore name is the Skhidna road, and the forward trench or bridge is not named. This is generic where a precise place was possible.
+- R11 (score 5): Not in the required form: no "Likhtar, this is Sparrow." opener, and no "out" (or "Over"). The facts themselves are short and in a who/where/how many order, but the format is incomplete.
+- R12 (score 8): English subtitle is about 38 words (12 + 17 + 5 + "Sparrow here"), just within the 40-word cap. At the limit but compliant, though the longest line runs long for 10 to 15 seconds.
+- R13 (score 6): Delivery note says "High urgency", but Day 4 is tense (days 3 to 5). Wrong level label, although the described delivery (clipped, controlled pace) is mostly pace and edge. "Slight static" is an extra effect.
+- R14 (score 7): Ukrainian lines paired one to one with English subtitles. The call sign «Горобець» / Sparrow is correct. Slip: «Горобець на зв'язку» is not the standard form, and the subtitle "Sparrow here" does not match the "this is Sparrow" pattern.

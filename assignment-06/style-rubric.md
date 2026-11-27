@@ -1,6 +1,30 @@
 # Style rubric: how each rule is scored 0 to 10
 
-This file is pasted into the Evaluator's prompt as written, so it is the rubric that is actually enforced. Rules are defined in `style-guide.md`. Scale for every rule: **0-2** clear violation or the rule is ignored; **3-5** partly met, a notable slip; **6-8** met with a small flaw; **9-10** fully met. A rule that cannot apply to the task is marked n/a with a reason (it is then left out of the overall mean). Absence of a violation is not enough for 9-10 when the rule asks for something positive (a call sign, a format); in that case 6-8 at most. Each example is one line, Ukrainian side omitted for brevity.
+This file is pasted into the Evaluator's prompt as written, so it is the rubric that is actually enforced. Rules are defined in `style-guide.md`. Scale for every rule: **0-2** clear violation or the rule is ignored; **3-5** partly met, a notable slip; **6-8** met with a small flaw; **9-10** fully met. Whether a rule is n/a is fixed by the task, not judged per draft: see **Applicability** below. Absence of a violation is not enough for 9-10 when the rule asks for something positive (a call sign, a format); in that case 6-8 at most. Each example is one line, Ukrainian side omitted for brevity.
+
+## Applicability: when a rule is n/a (fixed rule)
+
+Each rule needs a **subject**. Each task declares, once, which subjects it contains (`subjects` in `src/prompts.py`). If a rule's subject is absent from the task, the rule is **n/a for that task in every round** and is left out of the overall mean; if the subject is present, the rule **must** get a number 0-10 in every round. The Evaluator does not decide this: `src/run.py` reads the table below, tells the Evaluator which rules to score, rejects an "n/a" on an applicable rule, and writes the n/a rows itself. So no rule can switch between n/a and a number across rounds of the same task. What the draft happens to contain does not change applicability.
+
+| Rule | Subject it needs | Key |
+|---|---|---|
+| R1 | spoken text from or to the battalion (every task) | `always` |
+| R2 | higher command (Regiment) is part of the task | `higher_command` |
+| R3 | spoken text that could name the unit (every task) | `always` |
+| R4 | spoken text (every task) | `always` |
+| R5 | Sparrow is a speaker in the task | `sparrow_speaks` |
+| R6 | Vasyl is a speaker in the task | `vasyl_speaks` |
+| R7 | the task refers to the enemy | `enemy_referenced` |
+| R8 | spoken text (every task) | `always` |
+| R9 | the task names or implies a place (road, bridge, trench, bank) | `place_in_task` |
+| R10 | the task names a weapon or vehicle type (e.g. T-72B3) | `named_weapon_or_vehicle` |
+| R11 | a radio line or briefing (every task) | `always` |
+| R12 | a length limit from the guide or the task (every task) | `always` |
+| R13 | the task states the day and its urgency level | `day_level_given` |
+| R14 | spoken lines (every task) | `always` |
+| R15 | the task gives facts (every task) | `always` |
+
+Known cost of a fixed rule: a draft that breaks an n/a rule anyway (for example, speaks the regiment's number when the task has no higher command) is not penalised under that rule.
 
 ## R1 The unit
 - 0-2: names another unit ("263rd Brigade", "our company"), or the battalion is never identified. 3-5: "the battalion" only, no call sign where one is needed. 6-8: Likhtar or the Lanterns used, but wrongly (e.g. "Lantern" as a person). 9-10: correct call sign Likhtar / the Lanterns / 3rd Battalion where natural.

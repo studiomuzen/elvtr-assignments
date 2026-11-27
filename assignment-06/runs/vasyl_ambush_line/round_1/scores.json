@@ -3,80 +3,85 @@
     {
       "rule": "R1",
       "score": 6,
-      "reason": "Battalion is not named; no Likhtar or Lanterns. Not strictly needed in a one-line alert, but nothing identifies the unit, so no more than 6-8."
+      "reason": "Addresses the player as «Командире»/\"Commander\" correctly, but no Likhtar or Lanterns anywhere; the unit is never identified and there is no call sign opening."
     },
     {
       "rule": "R2",
       "score": "n/a",
-      "reason": "No higher command appears in the line, so Regiment is not needed and nothing is violated."
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
-      "score": 8,
-      "reason": "No 'Guards' or 'Separate'. Unit is not named, so there is no plain naming either."
+      "score": 7,
+      "reason": "No \"Guards\" or \"Separate\"; the unit is not named at all, so naming is only implied."
     },
     {
       "rule": "R4",
       "score": 8,
-      "reason": "Motto is absent and no slogan replaces it. 'Усі групи — вогонь!' is a plain order."
+      "reason": "Motto not used and no slogan; plain command. Nothing positive added, so capped at 8."
     },
     {
       "rule": "R5",
       "score": "n/a",
-      "reason": "Sparrow does not speak in this task."
+      "reason": "n/a by fixed rule: subject 'sparrow_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R6",
       "score": 3,
-      "reason": "Uses 'Командире' correctly and is short. But there is no dry or ironic humour and no mine-foreman flavour (shift, gallery, lamp, roof, tally). 'Усі групи — вогонь!' is an order and shouting, not level, fearless Vasyl. Ukrainian runs about 8 words, which fits, but the character is generic."
+      "reason": "Calls him \"commander\" and is not heroic, but there is no dry or ironic humour and no mine-foreman words (shift, gallery, lamp, roof). \"Даю команду: вогонь!\" / \"Giving the order: fire!\" has Vasyl issuing an order, which is not his role. The Ukrainian is also well over 9 words (about 13)."
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "No insults; 'вони' is a neutral word."
+      "reason": "No insults and no enemy label beyond the neutral pronoun \"вони\"/\"they\". Neutral and correct."
     },
     {
       "rule": "R8",
-      "score": 7,
-      "reason": "Plain, no gloating or gore. 'Вони на мосту!' is a bit melodramatic with the exclamation marks, and the delivery note goes theatrical with 'first explosions breaking over the transmission'."
+      "score": 6,
+      "reason": "Grounded with no gloating or gore, but \"весь стовп у вогневому мішку\"/\"the whole column is in the kill zone\" is a bit dramatic and verges on gloating about a kill. The exclamation marks add a heroic edge."
     },
     {
       "rule": "R9",
       "score": 5,
-      "reason": "Only 'the bridge', which is generic. The task says road bridges, and the lore has the Soborny Bridge and Skhidna road. A place is needed and none is named."
+      "reason": "Only \"на мосту\"/\"on the bridge\" is given, which is generic. The Soborny Bridge, Skhidna road and forward trench are not named, where a place is needed."
     },
     {
       "rule": "R10",
-      "score": 8,
-      "reason": "No weapons named, so none are invented. 'Fire' is generic but safe."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'named_weapon_or_vehicle' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R11",
       "score": 4,
-      "reason": "Short, but there is no call sign opening ('Likhtar, this is Miner'), no who-where-how-many, and no Over/out. 'Усі групи — вогонь!' is a shouted command, not radio brevity. The line has only 5 English words after the call to the commander."
+      "reason": "No call sign opening (no \"Likhtar, this is Miner\"), no who/where/how many in order, and no Over/out. It is brief but \"Даю команду: вогонь!\" is filler, and the line is two sentences with exclamations."
     },
     {
       "rule": "R12",
-      "score": 6,
-      "reason": "The task asks for one short line, and 9 English words is short. Still, it carries almost no information, and an alert should be as short as the line allows while remaining useful; it is within bounds but thin."
+      "score": 4,
+      "reason": "The English subtitle has about 17 words. The task asks for ONE short radio line, and the Ukrainian is well beyond the 3-9 words. It is a stretch for an alert (8-9 words max), so it is clearly outside the limit."
     },
     {
       "rule": "R13",
-      "score": 2,
-      "reason": "Day 5 is tense, but the draft states 'Peak urgency' and has a shout, which is the alarmed or critical level. The guide says nobody shouts and urgency is pace and edge. 'Rising to a shout' and 'engine noise and explosions' contradict the rule and the day."
+      "score": 3,
+      "reason": "Day 5 is tense, but the draft states \"High urgency\", which is the wrong level (alarmed/critical territory). Delivery is \"fast and low\" with a \"sharp\" push, and the exclamation marks imply volume. Urgency should be pace and edge at the tense level."
     },
     {
       "rule": "R14",
       "score": 7,
-      "reason": "Ukrainian and English are paired one to one. The English uses 'Commander' and no call signs are needed. The subtitle is italicised, and the Ukrainian is not marked unchecked. No call-sign slips."
+      "reason": "The Ukrainian line and English subtitle are paired one to one with a Delivery line. However, the call sign forms (Miner/Likhtar) are absent, and the subtitle is in italics with a slightly different structure than the Ukrainian."
     },
     {
       "rule": "R15",
-      "score": 5,
-      "reason": "'Усі групи — вогонь!' is an order and the player is the commander, so it breaks Vasyl-gives-advice. 'Усі групи' also implies a set of groups the task does not specify, though it reflects 'anti-tank teams'. 'Bridge' is singular where the task says 'road bridges'. It uses the ambush fact, but with a small unsupported precision."
+      "score": 4,
+      "reason": "\"весь стовп\"/\"the whole column\" is an unsupported specific, since the task only says enemy armour has driven onto the road bridges. \"Kill zone\" adds an unsupported mechanic. Vasyl gives an order (\"Giving the order: fire!\") rather than advice."
     }
   ],
-  "overall": 6.0,
-  "rules_counted": 13,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "overall": 5.5,
+  "rules_counted": 12,
+  "rules_na": [
+    "R2",
+    "R5",
+    "R10"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

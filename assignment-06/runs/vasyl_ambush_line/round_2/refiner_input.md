@@ -38,22 +38,21 @@ TASK
 Day 5 (tense). Enemy armour has just driven past the forward trench onto the road bridges and our anti-tank teams are about to open fire from ambush. Write ONE short radio line spoken by Vasyl, the battalion's deputy commander, to the player, the battalion commander, at the moment the ambush springs. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-Командире, вони на мосту! Усі групи — вогонь!
+Командире, вони на мосту, весь стовп у вогневому мішку! Даю команду: вогонь!
 
-*Commander, they're on the bridge! All teams — fire!*
+*Commander, they're on the bridge, the whole column is in the kill zone! Giving the order: fire!*
 
-Delivery: Peak urgency; sharp, clipped, and low-voiced at first, then rising to a shout on "вогонь," with engine noise and the first explosions breaking over the transmission.
+Delivery: High urgency. Vasyl speaks fast and low, voice tight but controlled, with a sharp, clipped push on "вогонь" as the ambush opens.
 
 REASONS (rules scored under 9)
-- R1 (score 6): Battalion is not named; no Likhtar or Lanterns. Not strictly needed in a one-line alert, but nothing identifies the unit, so no more than 6-8.
-- R3 (score 8): No 'Guards' or 'Separate'. Unit is not named, so there is no plain naming either.
-- R4 (score 8): Motto is absent and no slogan replaces it. 'Усі групи — вогонь!' is a plain order.
-- R6 (score 3): Uses 'Командире' correctly and is short. But there is no dry or ironic humour and no mine-foreman flavour (shift, gallery, lamp, roof, tally). 'Усі групи — вогонь!' is an order and shouting, not level, fearless Vasyl. Ukrainian runs about 8 words, which fits, but the character is generic.
-- R8 (score 7): Plain, no gloating or gore. 'Вони на мосту!' is a bit melodramatic with the exclamation marks, and the delivery note goes theatrical with 'first explosions breaking over the transmission'.
-- R9 (score 5): Only 'the bridge', which is generic. The task says road bridges, and the lore has the Soborny Bridge and Skhidna road. A place is needed and none is named.
-- R10 (score 8): No weapons named, so none are invented. 'Fire' is generic but safe.
-- R11 (score 4): Short, but there is no call sign opening ('Likhtar, this is Miner'), no who-where-how-many, and no Over/out. 'Усі групи — вогонь!' is a shouted command, not radio brevity. The line has only 5 English words after the call to the commander.
-- R12 (score 6): The task asks for one short line, and 9 English words is short. Still, it carries almost no information, and an alert should be as short as the line allows while remaining useful; it is within bounds but thin.
-- R13 (score 2): Day 5 is tense, but the draft states 'Peak urgency' and has a shout, which is the alarmed or critical level. The guide says nobody shouts and urgency is pace and edge. 'Rising to a shout' and 'engine noise and explosions' contradict the rule and the day.
-- R14 (score 7): Ukrainian and English are paired one to one. The English uses 'Commander' and no call signs are needed. The subtitle is italicised, and the Ukrainian is not marked unchecked. No call-sign slips.
-- R15 (score 5): 'Усі групи — вогонь!' is an order and the player is the commander, so it breaks Vasyl-gives-advice. 'Усі групи' also implies a set of groups the task does not specify, though it reflects 'anti-tank teams'. 'Bridge' is singular where the task says 'road bridges'. It uses the ambush fact, but with a small unsupported precision.
+- R1 (score 6): Addresses the player as «Командире»/"Commander" correctly, but no Likhtar or Lanterns anywhere; the unit is never identified and there is no call sign opening.
+- R3 (score 7): No "Guards" or "Separate"; the unit is not named at all, so naming is only implied.
+- R4 (score 8): Motto not used and no slogan; plain command. Nothing positive added, so capped at 8.
+- R6 (score 3): Calls him "commander" and is not heroic, but there is no dry or ironic humour and no mine-foreman words (shift, gallery, lamp, roof). "Даю команду: вогонь!" / "Giving the order: fire!" has Vasyl issuing an order, which is not his role. The Ukrainian is also well over 9 words (about 13).
+- R8 (score 6): Grounded with no gloating or gore, but "весь стовп у вогневому мішку"/"the whole column is in the kill zone" is a bit dramatic and verges on gloating about a kill. The exclamation marks add a heroic edge.
+- R9 (score 5): Only "на мосту"/"on the bridge" is given, which is generic. The Soborny Bridge, Skhidna road and forward trench are not named, where a place is needed.
+- R11 (score 4): No call sign opening (no "Likhtar, this is Miner"), no who/where/how many in order, and no Over/out. It is brief but "Даю команду: вогонь!" is filler, and the line is two sentences with exclamations.
+- R12 (score 4): The English subtitle has about 17 words. The task asks for ONE short radio line, and the Ukrainian is well beyond the 3-9 words. It is a stretch for an alert (8-9 words max), so it is clearly outside the limit.
+- R13 (score 3): Day 5 is tense, but the draft states "High urgency", which is the wrong level (alarmed/critical territory). Delivery is "fast and low" with a "sharp" push, and the exclamation marks imply volume. Urgency should be pace and edge at the tense level.
+- R14 (score 7): The Ukrainian line and English subtitle are paired one to one with a Delivery line. However, the call sign forms (Miner/Likhtar) are absent, and the subtitle is in italics with a slightly different structure than the Ukrainian.
+- R15 (score 4): "весь стовп"/"the whole column" is an unsupported specific, since the task only says enemy armour has driven onto the road bridges. "Kill zone" adds an unsupported mechanic. Vasyl gives an order ("Giving the order: fire!") rather than advice.

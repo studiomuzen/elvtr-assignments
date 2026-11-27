@@ -1,38 +1,21 @@
-**DAY 3: "GUNS FROM NINE"**
+**SPARROW – Day 3: "Guns from nine"**
 
-**SPARROW:**
-Увага всім. Розвідка. Рівно о дев'ятій ворог почне обстріл.
+«Увага всім. Говорить Горобець. День третій.»
+*Attention, everyone. Sparrow speaking. Day three.*
 
-*Attention, everyone. Intelligence. At nine sharp, the enemy opens fire.*
+«О дев'ятій починається обстріл. Гармати заговорять рівно о дев'ятій.»
+*The barrage begins at nine. The guns will open at nine sharp.*
 
-**SPARROW:**
-Після обстрілу колона піде зі сходу по головній дорозі.
+«Після обстрілу зі сходу головною дорогою піде колона: шість піхотних відділень, дві БМП-3М і їхній перший танк, Т-72Б3.»
+*After the barrage, a column comes from the east along the main road: six infantry squads, two BMP-3Ms, and their first tank, a T-72B3.*
 
-*After the barrage, a column advances from the east along the main road.*
+«Наша лінія: передова траншея на східному березі. Ми її тримаємо.»
+*Our line is the forward trench on the east bank. We hold it.*
 
-**SPARROW:**
-Шість піхотних відділень, дві БМП-3М і їхній перший танк, Т-72Б3.
+«Нічний конвой привіз нам власний танк. Тепер ми теж маємо чим відповісти.»
+*The night convoy brought us a tank of our own. Now we have something to answer with.*
 
-*Six infantry squads, two BMP-3Ms, and their first tank, a T-72B3.*
+«Погода: хмарно, без опадів. По місцях. Це все.»
+*Weather: overcast, dry. To your positions. That's all.*
 
-**SPARROW:**
-Наша лінія: передовий окоп на східному березі. Тримаємо його.
-
-*Our line: the forward trench on the east bank. We hold it.*
-
-**SPARROW:**
-Нічна колона привезла нам власний танк. Він з нами.
-
-*The night convoy brought us a tank of our own. It's with us.*
-
-**SPARROW:**
-Небо похмуре, сухо. Бачимо далеко, і нас теж бачать. Не підведіть голови.
-
-*Overcast and dry. We see far, and they see us too. Keep your heads down.*
-
-**SPARROW:**
-Дев'ята година. Готуйтесь.
-
-*Nine o'clock. Get ready.*
-
-**Delivery:** High urgency, controlled tension. Sparrow speaks low and fast, clipped, with no wasted words. A slight pause before "Т-72Б3" to weigh the threat, then steadier and firmer on "Тримаємо його" and the news of our tank. Final line dropped almost to a murmur.
+Delivery: High urgency, controlled tension. Low, clipped and steady, with no panic. A hard stop after "at nine sharp" and on the column's composition, slightly slower on "We hold it," and a flat, final tone on the last line.

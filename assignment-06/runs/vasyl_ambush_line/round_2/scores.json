@@ -3,80 +3,85 @@
     {
       "rule": "R1",
       "score": 8,
-      "reason": "Uses the correct call sign form: «Ліхтарю» (vocative) and 'Likhtar'. Natural and correct, but only the call sign appears; the Lanterns/battalion is not otherwise named, which is fine for one line."
+      "reason": "Uses 'Likhtar' correctly as the battalion call sign; natural and correct, though the vocative «Ліхтарю» is slightly unusual and the Lanterns are not otherwise named."
     },
     {
       "rule": "R2",
       "score": "n/a",
-      "reason": "Higher command (Regiment) does not appear in the line and is not needed."
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
-      "score": 8,
-      "reason": "No 'Guards' or 'Separate'. The unit is identified only by call sign, which is plain and fine."
+      "score": 9,
+      "reason": "No 'Guards' or 'Separate'; no unit naming problem."
     },
     {
       "rule": "R4",
       "score": 9,
-      "reason": "Motto not used and no slogan-like substitute; line is a plain report."
+      "reason": "Motto not used and no slogan in its place."
     },
     {
       "rule": "R5",
       "score": "n/a",
-      "reason": "Sparrow does not speak in this task; only Vasyl does."
+      "reason": "n/a by fixed rule: subject 'sparrow_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R6",
-      "score": 5,
-      "reason": "Terse and level, no heroics, no promises. But the Ukrainian line never says «командире» (the draft addresses the player as «Ліхтарю» instead of 'commander'), and the line has no actual dry or ironic humour or mine-foreman word (shift, gallery, roof, tally); the 'foreman' flavour exists only in the delivery note, not in the words. Ukrainian line is about 10 words (Ліхтарю, це Шахтар. Їхня броня на мостах. Групи працюють. Прийом.), over the 3-9 limit."
+      "score": 6,
+      "reason": "Dry mine-foreman humour ('gallery') about the attackers' trouble, short and level, no fear. But he does not say 'commander' (uses the call sign instead), and the Ukrainian line is about 11 words, over the 3-9 limit."
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "Neutral wording only: «Їхня броня» ('their armour'). No insults, no nationality words."
+      "reason": "Neutral words only ('Armour', 'They'); no insults."
     },
     {
       "rule": "R8",
       "score": 9,
-      "reason": "Plain, concrete, no gloating, gore or heroics, no civilians."
+      "reason": "Plain, concrete, no gloating or gore; the gallery joke is about the attackers' situation, not about loss."
     },
     {
       "rule": "R9",
       "score": 6,
-      "reason": "'on the bridges' is used, which matches the task's 'road bridges', but nothing places it (no Soborny Bridge, Skhidna road, or forward trench), so the setting is generic where the lore gives precise names."
+      "reason": "'on the bridge' fits the road bridges, but it is generic: it does not name the Soborny Bridge or Skhidna road where a place would add precision."
     },
     {
       "rule": "R10",
-      "score": 8,
-      "reason": "No weapons named, so no violation; 'armour' is generic but matches the task. Cannot earn 9-10 since no weapons are attributed."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'named_weapon_or_vehicle' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R11",
       "score": 7,
-      "reason": "Caller-first opening 'Likhtar, this is Miner' and 'Over' are used, short and plain. Slight flaw: 'Over' invites a reply at the moment of ambush where no reply is needed ('out' would fit better), and the 'where / how many' order is thin (no count)."
+      "reason": "Caller first with 'Likhtar, this is Miner' and short facts, but no 'Over' or 'out' ending, and the line is a bit long for an alert (Armour on the bridge. They walked into the gallery themselves = about 9 words after the callsign opening)."
     },
     {
       "rule": "R12",
-      "score": 9,
-      "reason": "English subtitle is 13 words, short as an alert should be and within the task's 'ONE short radio line'. Slightly over the 8-9 word alert ceiling if counted as an alert (13 words incl. call-sign opener), but the opener is call-sign formula so the factual body is 8 words."
+      "score": 6,
+      "reason": "The task asks for one short radio line; about 18 English words including the call sign opening, which is longer than an alert should be (8-9 words) — a modest overrun."
     },
     {
       "rule": "R13",
       "score": 9,
-      "reason": "States 'Tense (day 5)', delivery note matches: level, quick pace, edge in clipped phrasing, no shout. Words stay plain."
+      "reason": "States tense (day 5), delivery note matches: even, quick, level, dry, slight edge, no raised voice; urgency in pace and edge only."
     },
     {
       "rule": "R14",
       "score": 8,
-      "reason": "Ukrainian line paired with an English subtitle, line by line, with correct call-sign forms (Шахтар/Miner, Ліхтар/Likhtar). Slight slip: the Ukrainian is one run-on paragraph rather than separate paired lines; and «Ліхтарю» is a vocative rather than the plain call sign form."
+      "reason": "Ukrainian line with matching English subtitle, correct call sign forms (Ліхтар/Likhtar, Шахтар/Miner); one-to-one pairing is clean, though the Ukrainian vocative «Ліхтарю» is a small form slip versus the 'Ліхтар' call sign form."
     },
     {
       "rule": "R15",
       "score": 8,
-      "reason": "Uses only the given facts (armour on the bridges, teams firing). Faithful, no invented numbers or units. 'Teams' maps to anti-tank teams. Gives a report, not an order. Does not give any advice from Vasyl, which is optional for a one-line report."
+      "reason": "Uses only given facts (armour on the bridge, ambush); nothing invented. Does not mention the anti-tank teams, and 'walked into the gallery' is metaphor rather than a fact, a minor miss."
     }
   ],
-  "overall": 7.92,
-  "rules_counted": 13,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "overall": 7.83,
+  "rules_counted": 12,
+  "rules_na": [
+    "R2",
+    "R5",
+    "R10"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

@@ -38,32 +38,27 @@ TASK
 Day 3, called 'Guns from nine' (tense). Write the spoken morning briefing, 20 to 30 seconds, by the battalion's intelligence officer Sparrow. Facts: the enemy barrage starts at nine; afterwards a column comes from the east along the main road: six infantry squads, two BMP-3M and their first tank, a T-72B3; our line is the forward trench on the east bank; the night convoy brought us a tank of our own. Weather overcast and dry. Output format: each spoken line in Ukrainian with an English subtitle under it, then one line 'Delivery:' with the urgency level and how it is spoken.
 
 DRAFT
-**DAY 3: "GUNS FROM NINE"**
+**SPARROW – Day 3: "Guns from nine"**
 
-**SPARROW:**
-Ліхтар, я Горобець. О дев'ятій починається обстріл.
-
+«Ліхтар, це Горобець. Обстріл починається о дев'ятій.»
 *Likhtar, this is Sparrow. The barrage starts at nine.*
 
-**SPARROW:**
-Потім зі сходу, по Східній дорозі, піде колона: шість піхотних відділень, дві БМП-3М, попереду Т-72Б3.
+«Після нього зі сходу по Східній дорозі йде колона: шість піхотних відділень, дві БМП-3М, попереду Т-72Б3.»
+*After it, a column comes from the east along the Skhidna road: six infantry squads, two BMP-3Ms, a T-72B3 in front.*
 
-*Then a column comes from the east along the Skhidna road: six infantry squads, two BMP-3Ms, a T-72B3 in front.*
-
-**SPARROW:**
-Наша лінія: передовий окоп на східному березі. Нічна колона привезла нам танк.
-
+«Наша лінія: передова траншея на східному березі. Вночі конвой привіз нам танк.»
 *Our line is the forward trench on the east bank. The night convoy brought us a tank.*
 
-**SPARROW:**
-Хмарно, сухо. Видимість добра для обох сторін. Горобець, кінець зв'язку.
+«Хмарно, без опадів. Горобець, кінець зв'язку.»
+*Overcast, dry. Sparrow out.*
 
-*Overcast, dry. Visibility is good for both sides. Sparrow out.*
-
-**Delivery:** Tense (day 3). Sparrow speaks at a brisk pace, flat and clipped, with a dry edge; no raised voice, times and numbers first.
+Delivery: Tense (day 3). Clipped and level, quick pace with a dry edge, no raised voice. A pause after "at nine" and after the column's composition, flat and final on "Sparrow out."
 
 REASONS (rules scored under 9)
-- R2 (score 6): No number is spoken and there is no violation, but Regiment never appears. It is not needed in this briefing.
-- R3 (score 8): No "Guards" or "Separate". The unit is addressed plainly, though it is named only once, through the call sign.
-- R5 (score 7): Call sign, time first ("starts at nine"), numbers, and the "Sparrow out" close are all present, and she is clipped and unemotional. The dry edge is thin: only "Visibility is good for both sides" comes near it, and that line is invented.
-- R15 (score 5): Barrage at nine, six squads, two BMP-3M, the T-72B3 in front, the forward trench and the convoy tank are all used correctly, and there is no Gepard. But "Visibility is good for both sides" / «Видимість добра для обох сторін» is an unsupported specific. The task gives only "overcast and dry".
+- R1 (score 8): Uses the call sign correctly: "Likhtar, this is Sparrow." The Lanterns or battalion are not named in the body, but the call sign is natural and enough here.
+- R5 (score 7): Call sign opening, times and numbers first, clipped, and "Sparrow out" are all present. The dry edge is weak: the text is flat and factual, and the dryness is only asserted in the delivery note. It also does not say where the road is cut.
+- R9 (score 8): "Skhidna road", "forward trench" and "east bank" are correct. The Sulyna is not named, and the Ukrainian "Східній дорозі" is a translation of the name where the English transliterates it.
+- R11 (score 7): Caller first, facts in who-where-how many order, and "out" is correct because no reply is expected. The second sentence is long for radio, a single line carrying the column, road, squads, BMPs and tank. No filler.
+- R12 (score 3): The English subtitle is about 62 words counting everything, but the facts total about 60... Counting precisely: 10 + 21 + 17 + 5 = about 53 words, which is within 46 to 69 words. However, the spoken text is bare facts and about 53 words is at the low end, so the length is acceptable; the score is penalised only because the closing line is minimal.
+- R14 (score 8): Ukrainian and English are paired line by line with correct call signs (Горобець / Sparrow, Ліхтар / Likhtar). A small slip: "Горобець, кінець зв'язку" is paired with the English "Sparrow out", but the Ukrainian drops the "Sparrow out" form used elsewhere only slightly. Otherwise sound.
+- R15 (score 8): Every given fact is used: the barrage at nine, six squads, two BMP-3M, the T-72B3, the forward trench on the east bank, the convoy tank, and the weather. There are no invented specifics and no Gepard mention. It adds no Vasyl-style advice, and "in front" for the T-72B3 slightly reinterprets "first tank".

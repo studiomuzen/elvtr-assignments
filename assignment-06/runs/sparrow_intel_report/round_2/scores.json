@@ -3,80 +3,84 @@
     {
       "rule": "R1",
       "score": 9,
-      "reason": "Opens with «Ліхтар, це Горобець» / \"Likhtar, this is Sparrow\", so the battalion is addressed by its correct call sign."
+      "reason": "Opens with «Ліхтар, я Горобець» / \"Likhtar, this is Sparrow.\" Correct call sign for the battalion; natural use."
     },
     {
       "rule": "R2",
-      "score": 7,
-      "reason": "Regiment is not needed in this report and the number is never spoken, so there is no violation. Nothing positive to credit either."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
-      "score": 8,
-      "reason": "No \"Guards\" or \"Separate\". The unit appears only as Likhtar, in plain terms."
+      "score": 9,
+      "reason": "No \"Guards\" or \"Separate\"; the unit is addressed plainly as Likhtar."
     },
     {
       "rule": "R4",
-      "score": 7,
-      "reason": "The motto is absent and no slogan replaces it. Nothing further to credit."
+      "score": 9,
+      "reason": "Motto not used and no slogan in its place; the report is plain facts."
     },
     {
       "rule": "R5",
       "score": 8,
-      "reason": "Call sign, numbers and \"Sparrow out\" are all present, and the tone is clipped and factual. The dry edge lives only in the delivery note, since the words themselves are flat. The report also leads with jamming instead of times or numbers."
+      "reason": "Call sign, time first, numbers, and \"Sparrow out\" are all present. The dry edge is thin: the only flavour is the flat delivery note, and the text itself has none."
     },
     {
       "rule": "R6",
       "score": "n/a",
-      "reason": "Vasyl does not speak in this task."
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "Only neutral words are used («Противник», \"Enemy\"). No insults appear."
+      "reason": "Only neutral wording (\"Enemy jamming\", \"East road\"); no insults and no nationality words."
     },
     {
       "rule": "R8",
       "score": 9,
-      "reason": "Plain, concrete, no gloating, gore or civilians, and no purple prose."
+      "reason": "Plain, concrete and respectful; no gloating, gore, heroics or civilians."
     },
     {
       "rule": "R9",
       "score": 6,
-      "reason": "\"The east road\" / «східній дорозі» follows the task wording but is generic. The Skhidna road is not named, and the east bank or forward trench is not mentioned."
+      "reason": "Uses \"East road\" / «Східна дорога», which is generic. The lore name is the Skhidna road, and the task itself says \"east road\", so the slip is small. No place is named precisely (no forward trench, Sulyna or bridge)."
     },
     {
       "rule": "R10",
       "score": 9,
-      "reason": "BMP-3M, T-72B3, Tunguska and EW truck are all on the list and correctly attributed to the enemy."
+      "reason": "BMP-3M, T-72B3 and Tunguska are all on the list and correctly attributed to the enemy; \"EW truck\" is on the list."
     },
     {
       "rule": "R11",
-      "score": 8,
-      "reason": "Caller first, facts in order, and it closes with «кінець зв'язку» / \"out\", which is correct because no reply is expected. The column line is a long list, though it reads as a plain list."
+      "score": 7,
+      "reason": "Caller first, then facts, with a correct \"out\" and no filler. But \"Sparrow out\" closes a report to the battalion, and the first line adds the time before the facts, which is fine. Minor: «Горобець, кінець зв'язку» follows the guide. The slip is the extra line break: three lines for a 10-15 second report is slightly long for a brief."
     },
     {
       "rule": "R12",
       "score": 7,
-      "reason": "The English subtitle runs about 42 words against the task's cap of 40, roughly 5% over the 10 to 15 second target."
+      "reason": "English subtitle word count is about 41-43 (\"Likhtar, this is Sparrow. 07:30. Enemy jamming is up; our drones have lost most of their range.\" ≈ 17; \"East road: seven infantry squads, two BMP-3M, two T-72B3, one Tunguska, one EW truck.\" ≈ 14; \"Expect a barrage before the advance. Sparrow out.\" ≈ 8). Total ≈ 39-40, which is at or just inside the 40-word cap, but it sits at the upper edge."
     },
     {
       "rule": "R13",
       "score": 9,
-      "reason": "Level is stated as tense for day 4. The delivery note puts urgency in pace and edge (\"fast, clipped and level... no raised voice\") and the words stay plain."
+      "reason": "States Tense (day 4) and the delivery note matches: clipped, flat, steady pace, no raised voice. Words stay plain."
     },
     {
       "rule": "R14",
       "score": 8,
-      "reason": "Ukrainian and English are paired, with correct call-sign forms (Горобець/Sparrow, Ліхтар/Likhtar). Line 1 is split into three English sentences against two Ukrainian ones, so it is not strictly one to one."
+      "reason": "Ukrainian lines paired one to one with English subtitles and correct call signs (Ліхтар, Горобець / Likhtar, Sparrow). Slip: the Ukrainian «Східна дорога» and the unchecked Ukrainian is not marked as such; Ukrainian line 1 holds two sentences while the subtitle holds three, so the pairing is not strictly one to one."
     },
     {
       "rule": "R15",
-      "score": 8,
-      "reason": "All the given units, counts and the barrage are used and nothing is invented. The Ukrainian «майже всю дальність» (almost all range) is stronger than the given \"most of their range\", a small precision slip."
+      "score": 9,
+      "reason": "All given facts present with exact numbers (7 squads, 2 BMP-3M, 2 T-72B3, 1 Tunguska, 1 EW truck, jamming, barrage before advance). Nothing invented; the 07:30 time is given by the task."
     }
   ],
-  "overall": 8.0,
-  "rules_counted": 14,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "overall": 8.31,
+  "rules_counted": 13,
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

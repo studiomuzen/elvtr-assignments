@@ -3,80 +3,84 @@
     {
       "rule": "R1",
       "score": 6,
-      "reason": "No call sign or unit named at all. The report is addressed to the battalion but never says 'Likhtar'; nothing is wrong, but the rule asks for a positive identification where natural."
+      "reason": "Never addresses the battalion as Likhtar or the Lanterns; opens «Горобець на зв'язку» / \"Sparrow here\" with no 'Likhtar'. Not wrong, but the unit is not identified where it would be natural."
     },
     {
       "rule": "R2",
       "score": "n/a",
-      "reason": "Higher command (Regiment) does not appear and is not needed in this report."
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
-      "score": 7,
-      "reason": "No 'Guards' or 'Separate'. The unit is not named, so there is no plain naming to reward, which caps the score at 7."
+      "score": 8,
+      "reason": "No 'Guards' or 'Separate'. The unit is not named at all, so it is plain but not explicit."
     },
     {
       "rule": "R4",
-      "score": 7,
-      "reason": "The motto is not used and no slogan replaces it. Absence of a violation, so the score stays in the 6-8 band."
+      "score": 8,
+      "reason": "Motto not used and no slogan in its place. Nothing positive to credit beyond absence."
     },
     {
       "rule": "R5",
-      "score": 4,
-      "reason": "Clipped, with facts and numbers, but it has no 'Likhtar, this is Sparrow.' opening, no 'Sparrow out.' closing and no dry edge. The 'Sparrow:' label is only a script tag, not spoken. The Ukrainian also has no «Горобець» call sign."
+      "score": 5,
+      "reason": "Clipped and factual, but the opening is \"Sparrow here\" instead of \"Likhtar, this is Sparrow.\", there is no \"Sparrow out.\" and no dry edge. Times and numbers are not first: no 07:30 time is given."
     },
     {
       "rule": "R6",
       "score": "n/a",
-      "reason": "Vasyl does not speak in this task."
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "Only neutral words are used: 'Ворог' / 'Enemy'. There are no insults and no nationality words."
+      "reason": "Only neutral wording (\"Enemy jamming\", \"East road\"), with no insults or nationality words."
     },
     {
       "rule": "R8",
       "score": 9,
-      "reason": "Plain, concrete and grounded, with no gloating, gore or civilians."
+      "reason": "Plain, concrete, no gloating, gore or heroics, no civilians."
     },
     {
       "rule": "R9",
-      "score": 6,
-      "reason": "'Східна дорога' / 'East road' is generic. The lore name is the Skhidna road, which would have been more precise. The task itself says 'east road', so the slip is small."
+      "score": 5,
+      "reason": "Only \"East road\" is used; the lore name is the Skhidna road, and the forward trench or bridge is not named. This is generic where a precise place was possible."
     },
     {
       "rule": "R10",
-      "score": 8,
-      "reason": "BMP-3M, T-72B3, Tunguska and EW truck are all in the list and correctly attributed. Small flaw: the Ukrainian «Тунгуска» in the vehicle list is fine, but the subtitle 'Tunguska' is used as given."
+      "score": 9,
+      "reason": "BMP-3M, T-72B3 and Tunguska are all on the list and correctly attributed. \"EW truck\" is also on the list."
     },
     {
       "rule": "R11",
-      "score": 4,
-      "reason": "Brief, but there is no call-sign opening ('Likhtar, this is Sparrow.') and no 'Out' («кінець зв'язку»). The fact order is acceptable, but the broadcast framing is missing. The second line, a list of 5 vehicle types, is read as one block."
+      "score": 5,
+      "reason": "Not in the required form: no \"Likhtar, this is Sparrow.\" opener, and no \"out\" (or \"Over\"). The facts themselves are short and in a who/where/how many order, but the format is incomplete."
     },
     {
       "rule": "R12",
-      "score": 9,
-      "reason": "The English subtitle has about 33 words (9 + 16 + 6 + the list counted once), under the 40-word cap and within the 10-15 second target."
+      "score": 8,
+      "reason": "English subtitle is about 38 words (12 + 17 + 5 + \"Sparrow here\"), just within the 40-word cap. At the limit but compliant, though the longest line runs long for 10 to 15 seconds."
     },
     {
       "rule": "R13",
-      "score": 7,
-      "reason": "Day 4 tense is stated and the delivery is clipped without panic. Small flaws: 'High urgency, tense' is a muddled label because tense is not 'high' on the four-level scale, and 'slower and heavier' on the last line slightly leans on tone rather than pace and edge."
+      "score": 6,
+      "reason": "Delivery note says \"High urgency\", but Day 4 is tense (days 3 to 5). Wrong level label, although the described delivery (clipped, controlled pace) is mostly pace and edge. \"Slight static\" is an extra effect."
     },
     {
       "rule": "R14",
-      "score": 6,
-      "reason": "Line-by-line Ukrainian with English subtitle pairs, one to one. Slips: no call signs appear to check, and the first line's Ukrainian says 'глушить зв'язок' (jamming communications) while the subtitle says 'Enemy jamming is up', a small mismatch with the subtitle. The Ukrainian also does not give the drone fact 'most of their range' exactly, and the pairing is not one to one in wording."
+      "score": 7,
+      "reason": "Ukrainian lines paired one to one with English subtitles. The call sign «Горобець» / Sparrow is correct. Slip: «Горобець на зв'язку» is not the standard form, and the subtitle \"Sparrow here\" does not match the \"this is Sparrow\" pattern."
     },
     {
       "rule": "R15",
-      "score": 8,
-      "reason": "All the given facts are used with correct numbers and no invention. Slight drift: the Ukrainian 'глушить зв'язок' means jamming communications, not the generic jamming given in the task."
+      "score": 9,
+      "reason": "All facts are used correctly (jamming, drone range, seven squads, two BMP-3M, two T-72B3, one Tunguska, one EW truck, barrage before advance) and nothing is invented. \"Most\" for \"майже всю\" is faithful. Sparrow gives threat only."
     }
   ],
-  "overall": 6.92,
+  "overall": 7.23,
   "rules_counted": 13,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

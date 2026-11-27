@@ -8,31 +8,52 @@ import prompts as P
 RULE_IDS = [f"R{i}" for i in range(1, 16)]
 
 
+def rule_subjects():
+    """Rule -> subject key, read from the Applicability table in style-rubric.md (the published rubric is the source)."""
+    found = dict(re.findall(r"^\| (R\d+) \|[^|]*\| `([a-z_]+)` \|$", P.read("style-rubric.md"), re.M))
+    assert sorted(found, key=lambda r: int(r[1:])) == RULE_IDS, "Applicability table must list R1..R15"
+    return found
+
+
+def applicability(task):
+    """Fixed per task: a rule applies if its subject is 'always' or is declared in the task's subjects.
+    Returns {rule: None if it applies, else the n/a reason}. The draft and the model have no say."""
+    subj = set(task["subjects"])
+    return {r: None if k == "always" or k in subj else
+            f"n/a by fixed rule: subject '{k}' is absent from the task (style-rubric.md, Applicability)"
+            for r, k in rule_subjects().items()}
+
+
 def generate(task):
     return call_model(P.GENERATOR_SYSTEM, P.SETTING + "\n\nTASK: " + task["text"]).strip()
 
 
 def evaluate(task, draft):
-    """Evaluator sees the guide, rubric, task and draft only. Overall is computed here, not by the model."""
+    """Evaluator sees the guide, rubric, task and draft only. Which rules are n/a and the overall are decided here, not by the model."""
+    na = applicability(task)
+    todo = [r for r in RULE_IDS if na[r] is None]
     prompt = (f"STYLE GUIDE\n{P.read('style-guide.md')}\n\nRUBRIC\n{P.read('style-rubric.md')}\n\n"
-              f"TASK\n{task['text']}\n\nDRAFT\n{draft}\n")
+              f"TASK\n{task['text']}\n\nRULES TO SCORE (fixed for this task; an integer for each, never n/a)\n{', '.join(todo)}\n\n"
+              f"DRAFT\n{draft}\n")
     err = None
     for _ in range(3):
         raw = call_model(P.EVALUATOR_SYSTEM, prompt)
         try:
             m = re.search(r"\{.*\}", raw, re.S)
-            rules = json.loads(m.group(0))["rules"]
-            by = {r["rule"]: r for r in rules}
-            assert all(i in by for i in RULE_IDS), "missing rules"
+            by = {r["rule"]: r for r in json.loads(m.group(0))["rules"]}
+            assert all(i in by for i in todo), "missing rules"
             out = []
             for i in RULE_IDS:
-                s = by[i]["score"]
-                if s != "n/a":
-                    s = int(s); assert 0 <= s <= 10
+                if na[i] is not None:  # whatever the model said about this rule is ignored
+                    out.append({"rule": i, "score": "n/a", "reason": na[i]})
+                    continue
+                s = int(by[i]["score"])  # "n/a" on an applicable rule raises here and the call is repeated
+                assert 0 <= s <= 10
                 out.append({"rule": i, "score": s, "reason": str(by[i].get("reason", ""))})
             nums = [r["score"] for r in out if r["score"] != "n/a"]
             return {"rules": out, "overall": round(sum(nums) / len(nums), 2), "rules_counted": len(nums),
-                    "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"}
+                    "rules_na": [i for i in RULE_IDS if na[i] is not None],
+                    "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"}
         except Exception as e:  # noqa: BLE001
             err = e
     raise RuntimeError(f"evaluator returned invalid JSON 3 times: {err}")
@@ -52,6 +73,20 @@ def save(d, name, text):
         f.write(text if isinstance(text, str) else json.dumps(text, indent=2, ensure_ascii=False))
 
 
+def choose(overalls):
+    """Best round wins: highest overall; a tie goes to the earlier round. Returns (round number, reason)."""
+    best = max(overalls)
+    tied = [i + 1 for i, o in enumerate(overalls) if o == best]
+    n = tied[0]
+    if len(tied) > 1:
+        why = f"rounds {', '.join(map(str, tied))} tie at {best}; the earlier round wins"
+    elif n == len(overalls):
+        why = f"highest overall ({best}); it is also the last round"
+    else:
+        why = f"highest overall ({best}); the last round, {len(overalls)}, scored lower ({overalls[-1]})"
+    return n, why
+
+
 def run_task(name, out, threshold, max_rounds):
     task = P.TASKS[name]
     rounds, draft, stop = [], None, None
@@ -65,13 +100,20 @@ def run_task(name, out, threshold, max_rounds):
         scores = evaluate(task, draft)
         save(d, "draft.md", draft + "\n")
         save(d, "scores.json", scores)
-        rounds.append({"round": n, "overall": scores["overall"], "scores": scores})
+        rounds.append({"round": n, "overall": scores["overall"], "scores": scores, "draft": draft})
         print(f"{name} round {n}: overall {scores['overall']}", flush=True)
         if scores["overall"] >= threshold:
             stop = f"overall >= {threshold}"; break
     stop = stop or f"reached {max_rounds} rounds"
-    return {"task": name, "scores_by_round": [r["overall"] for r in rounds], "final_round": rounds[-1]["round"],
-            "final_overall": rounds[-1]["overall"], "stop_reason": stop}
+    overalls = [r["overall"] for r in rounds]
+    pick, why = choose(overalls)
+    res = {"task": name, "scores_by_round": overalls, "rounds_run": len(rounds), "stop_reason": stop,
+           "chosen_round": pick, "chosen_overall": overalls[pick - 1], "chosen_why": why,
+           "rules_na_every_round": rounds[0]["scores"]["rules_na"], "rules_counted": rounds[0]["scores"]["rules_counted"]}
+    save(os.path.join(out, name), "chosen.json", res)
+    save(os.path.join(out, name), "final.md", rounds[pick - 1]["draft"] + "\n")
+    print(f"{name}: returned round {pick} ({why})", flush=True)
+    return res
 
 
 def main():
@@ -89,10 +131,12 @@ def main():
         old = {s["task"]: s for s in json.load(open(sj))}
         old.update({s["task"]: s for s in summ}); summ = [old[k] for k in P.TASKS if k in old]
     save(a.out, "summary.json", summ)
-    rows = ["| Task | Round 1 | Round 2 | Round 3 | Round 4 | Final round | Final overall | Stop reason |", "|---|---|---|---|---|---|---|---|"]
+    rows = ["| Task | Round 1 | Round 2 | Round 3 | Round 4 | Stop reason | Returned round | Returned overall | Why this round | n/a every round |",
+            "|---|---|---|---|---|---|---|---|---|---|"]
     for s in summ:
         c = [str(x) for x in s["scores_by_round"]] + ["-"] * (4 - len(s["scores_by_round"]))
-        rows.append(f"| {s['task']} | " + " | ".join(c) + f" | {s['final_round']} | {s['final_overall']} | {s['stop_reason']} |")
+        rows.append(f"| {s['task']} | " + " | ".join(c) + f" | {s['stop_reason']} | {s['chosen_round']} | {s['chosen_overall']} | "
+                    f"{s['chosen_why']} | {', '.join(s['rules_na_every_round'])} |")
     save(a.out, "summary.md", "# Overall score per round\n\n" + "\n".join(rows) + "\n")
     print("\n".join(rows))
 

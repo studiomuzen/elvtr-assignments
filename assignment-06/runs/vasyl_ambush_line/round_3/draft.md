@@ -1,5 +1,5 @@
-Командире, їхня броня на мостах. Зміна почалась.
+Ліхтар, це Шахтар. Командире, броня в галереї. Підпирайте дах.
 
-*Commander, their armour is on the bridges. The shift has started.*
+*Likhtar, this is Miner. Commander, armour in the gallery. Hold the roof.*
 
-Delivery: Tense (day 5); level and dry, a foreman announcing the start of a shift. Pace is quick and the edge is in the clipped phrasing. No shout, no sound effects.
+Delivery: Tense (day 5). Vasyl speaks at an even, quick pace, level and dry, with a slight edge on "галереї". No raised voice.

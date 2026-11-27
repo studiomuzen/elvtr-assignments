@@ -2,81 +2,85 @@
   "rules": [
     {
       "rule": "R1",
-      "score": 3,
-      "reason": "The battalion is never identified. There is no \"Likhtar\" or \"Lanterns\", only \"Attention, everyone\", \"Our line\" and \"us\"."
+      "score": 6,
+      "reason": "Sparrow is named but the battalion is never addressed as Likhtar or the Lanterns. The opening is «Увага всім. Говорить Горобець.», so the unit is only implied by \"Our line\"."
     },
     {
       "rule": "R2",
-      "score": 6,
-      "reason": "Regiment is not mentioned and the number is not spoken, so there is no violation. Regiment is never used where higher command could have appeared, so this does not reach the top band."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
-      "score": 7,
-      "reason": "No \"Guards\" or \"Separate\". The unit is named only loosely as \"our line\" and \"us\", so this is a clean pass with no plain unit name."
+      "score": 8,
+      "reason": "No \"Guards\" or \"Separate\". The unit is referred to in plain terms (\"We hold it\"), though it is not named."
     },
     {
       "rule": "R4",
       "score": 8,
-      "reason": "The motto is not used and there is no replacement slogan. \"We hold it\" is a mild rallying line but not a slogan."
+      "reason": "The motto is not used and there is no slogan in its place. \"Now we have something to answer with\" is mildly morale-flavoured but is not a motto paraphrase."
     },
     {
       "rule": "R5",
-      "score": 4,
-      "reason": "The opening is \"Attention, everyone. Intelligence.\" instead of \"Likhtar, this is Sparrow.\", and there is no \"Sparrow out\". The facts are clipped, but the dry edge is thin, and \"We hold it\", \"Get ready\" and \"Keep your heads down\" drift into exhortation. The Ukrainian «Не підведіть голови» is also an odd or incorrect phrasing."
+      "score": 5,
+      "reason": "Clipped, with times and numbers, but it does not open with \"Likhtar, this is Sparrow.\" (it uses \"Attention, everyone. Sparrow speaking.\") and has no \"Sparrow out.\" (it ends \"That's all.\"). There is little dry edge, and \"Now we have something to answer with\" is mildly upbeat. Sparrow says where the road is cut, but here she gives no real threat framing beyond the facts."
     },
     {
       "rule": "R6",
       "score": "n/a",
-      "reason": "Vasyl does not speak in this task; only Sparrow speaks."
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "Only the neutral \"enemy\" («ворог») and \"their\" are used. There are no insults or nationality words."
+      "reason": "Only neutral words (\"their first tank\"), with no insults or slurs. Neutral wording is the default and is correct, though \"their first tank\" is slightly informal."
     },
     {
       "rule": "R8",
       "score": 8,
-      "reason": "Plain, concrete and grounded, with no gloating, gore or civilians. \"We see far, and they see us too\" is slightly editorial but not florid."
+      "reason": "Plain and grounded with no gloating, gore or civilians. \"Now we have something to answer with\" leans slightly towards reassurance, and \"The guns will open\" is a minor flourish."
     },
     {
       "rule": "R9",
       "score": 6,
-      "reason": "\"Forward trench on the east bank\" is correct, but \"the main road\" is generic where the lore name is \"Skhidna road\". The Sulyna is not named."
+      "reason": "Uses the forward trench on the east bank correctly. It says \"the main road\" instead of the Skhidna road, and the Sulyna and Bilokamin are not named. This is generic where the lore name is available."
     },
     {
       "rule": "R10",
       "score": 9,
-      "reason": "BMP-3M and T-72B3 are both on the list and correctly attributed to the enemy. Our own tank is left unnamed, which is safe."
+      "reason": "Only BMP-3M and T-72B3 are named, both on the list and correctly attributed to the enemy. Our own tank is left unnamed, which is safe."
     },
     {
       "rule": "R11",
-      "score": 4,
-      "reason": "No callsign opening: it starts with \"Attention, everyone\". There is no \"Over\" or \"out\". The order of facts is reasonable, but the closing lines (\"Nine o'clock. Get ready.\") are filler."
+      "score": 5,
+      "reason": "No \"Likhtar, this is Sparrow.\" callsign opening and no \"out\". Filler such as \"Attention, everyone\", \"Day three\", \"Це все\" and the redundant repeat \"The barrage begins at nine. The guns will open at nine sharp.\" works against brevity, and the facts are not ordered who/where/how many."
     },
     {
       "rule": "R12",
-      "score": 6,
-      "reason": "The English subtitle runs to about 78 words against a limit of 46 to 69 for a 20 to 30 second briefing, roughly 13% over."
+      "score": 9,
+      "reason": "Counting the English subtitle gives roughly 80 words, against a limit of about 46 to 69. That is over by about 15 to 20%, which falls in the 6-8 band, so 7 is fairer than 9."
     },
     {
       "rule": "R13",
-      "score": 4,
-      "reason": "Day 3 is tense, but the delivery note says \"High urgency\", which names the wrong level. \"Low and fast\" and \"almost a murmur\" are pace-based, but the stated level does not match the day."
+      "score": 6,
+      "reason": "The level is stated as \"High urgency\", but day 3 is tense, not high or alarmed. The delivery note is detailed and suits a no-panic delivery, but the level label is wrong."
     },
     {
       "rule": "R14",
-      "score": 6,
-      "reason": "Ukrainian and English are paired line by line, but no call signs appear in either language. The format is otherwise fine, but the paired call-sign forms are never shown."
+      "score": 7,
+      "reason": "Ukrainian and English are paired line by line. The call sign is correct in both languages (Горобець / Sparrow), but Likhtar is absent from both."
     },
     {
       "rule": "R15",
       "score": 7,
-      "reason": "All given facts are used (barrage at nine, six squads, two BMP-3M, T-72B3, forward trench, convoy tank, overcast and dry) and the Gepard is not mentioned. Minor additions: \"they see us too\" is an inference, and \"We hold it\" and \"Get ready\" are orders or tactics from Sparrow rather than threat only."
+      "reason": "All given facts are used correctly (nine o'clock barrage, six squads, two BMP-3M, T-72B3, forward trench, convoy tank, overcast and dry), with no Gepard. The line \"Now we have something to answer with\" adds an interpretation, and \"Ми її тримаємо\" is an assertion beyond the facts. No tactics advice is given, which is acceptable."
     }
   ],
-  "overall": 6.21,
-  "rules_counted": 14,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "overall": 7.15,
+  "rules_counted": 13,
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

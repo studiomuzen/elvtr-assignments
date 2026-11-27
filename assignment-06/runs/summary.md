@@ -1,7 +1,7 @@
 # Overall score per round
 
-| Task | Round 1 | Round 2 | Round 3 | Round 4 | Final round | Final overall | Stop reason |
-|---|---|---|---|---|---|---|---|
-| vasyl_ambush_line | 6.0 | 7.92 | 7.71 | 8.0 | 4 | 8.0 | reached 4 rounds |
-| sparrow_intel_report | 6.92 | 8.0 | 8.5 | - | 3 | 8.5 | overall >= 8.5 |
-| day3_briefing | 6.21 | 8.36 | 8.0 | 8.71 | 4 | 8.71 | overall >= 8.5 |
+| Task | Round 1 | Round 2 | Round 3 | Round 4 | Stop reason | Returned round | Returned overall | Why this round | n/a every round |
+|---|---|---|---|---|---|---|---|---|---|
+| vasyl_ambush_line | 5.5 | 7.83 | 7.92 | 8.17 | reached 4 rounds | 4 | 8.17 | highest overall (8.17); it is also the last round | R2, R5, R10 |
+| sparrow_intel_report | 7.23 | 8.31 | 8.77 | - | overall >= 8.5 | 3 | 8.77 | highest overall (8.77); it is also the last round | R2, R6 |
+| day3_briefing | 7.15 | 7.92 | 8.77 | - | overall >= 8.5 | 3 | 8.77 | highest overall (8.77); it is also the last round | R2, R6 |

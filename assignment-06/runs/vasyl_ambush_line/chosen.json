@@ -1,0 +1,20 @@
+{
+  "task": "vasyl_ambush_line",
+  "scores_by_round": [
+    5.5,
+    7.83,
+    7.92,
+    8.17
+  ],
+  "rounds_run": 4,
+  "stop_reason": "reached 4 rounds",
+  "chosen_round": 4,
+  "chosen_overall": 8.17,
+  "chosen_why": "highest overall (8.17); it is also the last round",
+  "rules_na_every_round": [
+    "R2",
+    "R5",
+    "R10"
+  ],
+  "rules_counted": 12
+}

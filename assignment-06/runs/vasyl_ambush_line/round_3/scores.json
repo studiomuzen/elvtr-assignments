@@ -2,81 +2,86 @@
   "rules": [
     {
       "rule": "R1",
-      "score": 7,
-      "reason": "No unit name or call sign appears in the line. It is a short Vasyl line to the commander, so none is strictly needed, but nothing identifies the Lanterns or Likhtar."
+      "score": 9,
+      "reason": "«Ліхтар, це Шахтар» / \"Likhtar, this is Miner\" uses the battalion call sign correctly and naturally."
     },
     {
       "rule": "R2",
-      "score": 6,
-      "reason": "Higher command does not appear and there is no violation. Regiment is not needed, so this is capped at the 6-8 band."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
-      "score": 8,
-      "reason": "No 'Guards' or 'Separate'. The unit is not named at all, so there is no plain-terms naming to reward."
+      "score": 9,
+      "reason": "No \"Guards\" or \"Separate\"; the unit is named only by the plain call sign Likhtar."
     },
     {
       "rule": "R4",
-      "score": 8,
-      "reason": "No motto and no slogan. 'The shift has started' is a foreman's phrase, not a paraphrase of the motto."
+      "score": 9,
+      "reason": "Motto absent and no slogan in its place; \"Hold the roof\" is a mine-foreman image, not a motto paraphrase."
     },
     {
       "rule": "R5",
       "score": "n/a",
-      "reason": "Only Vasyl speaks in this task. Sparrow does not appear."
+      "reason": "n/a by fixed rule: subject 'sparrow_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R6",
       "score": 8,
-      "reason": "Uses 'Командире' / 'Commander' and a mine-foreman word ('Зміна' / 'shift'), and the line is short, level and without heroics. The Ukrainian is 6 words, within the 3-9 range. The irony is mild: 'The shift has started' is dry, but the humour is thin. No fear, no promise, no football words."
+      "reason": "Short, level, dry, with mine-foreman words (\"gallery\", \"roof\") and \"Commander\". Ukrainian body is 5 words, within 3-9. Minor misses: the humour is thin, no real irony or chuckle. \"Підпирайте дах\" is close to an order rather than dry advice."
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "Neutral 'їхня броня' / 'their armour'. No insults, which is allowed."
+      "reason": "Enemy named only as \"armour\" (\"броня\"), neutral, no insults."
     },
     {
       "rule": "R8",
-      "score": 9,
-      "reason": "Plain, concrete, grounded. No gloating, gore or heroics, and no civilians."
+      "score": 8,
+      "reason": "Plain, grounded, no gloating or gore. The \"gallery\" metaphor is slightly figurative but fits Vasyl's mine idiom."
     },
     {
       "rule": "R9",
-      "score": 6,
-      "reason": "'on the bridges' matches the task but names no place. The task says 'road bridges' and the forward trench, and the line could have used the Sulyna or the Soborny Bridge. The generic wording is acceptable but not precise."
+      "score": 5,
+      "reason": "The setting is only implied through the \"gallery\" metaphor. No place is named (bridge, Skhidna road, forward trench), so the ambush location is not conveyed. It is generic where the task implies a place."
     },
     {
       "rule": "R10",
-      "score": 7,
-      "reason": "'Armour' is a generic term and no weapon is named. This is allowed, but it does not show precise weapon naming."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'named_weapon_or_vehicle' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R11",
-      "score": 6,
-      "reason": "The line is brief and plain, with who and where in order. But it is addressed to the commander with no 'Over' or 'out'. That fits an in-battle alert from an officer beside the player, but the radio form is thin."
+      "score": 7,
+      "reason": "Caller first and brief, with no filler. But after the call sign there is no who-where-how-many fact (no count, no location). No \"Over\" or \"out\", which is arguably fine for a no-reply line, but the sign-off is not marked."
     },
     {
       "rule": "R12",
-      "score": 9,
-      "reason": "The English subtitle is 11 words, as short as an alert allows. The Ukrainian is 6 words. The alert limit of 8-9 words is slightly exceeded in English, but the line is still very short."
+      "score": 8,
+      "reason": "The task asks for ONE short line, and the guide says an alert is as short as the line allows. The English subtitle is 12 words, short, but the call-sign opener plus two sentences is slightly more than a minimal alert."
     },
     {
       "rule": "R13",
       "score": 9,
-      "reason": "States day 5 tense. The delivery note matches: quick pace, edge in the clipped phrasing, no shout. Wording stays plain, and urgency is in pace and edge, not volume."
+      "reason": "States Tense (day 5), and the delivery note (even, quick, dry, slight edge, no raised voice) matches. Urgency is only in pace and edge, and the words are plain."
     },
     {
       "rule": "R14",
       "score": 8,
-      "reason": "Ukrainian line paired one to one with an English subtitle. No call signs appear, so the forms cannot be checked. The format is correct."
+      "reason": "Ukrainian line and English subtitle are paired, with correct call-sign forms (Ліхтар/Likhtar, Шахтар/Miner). Minor slip: the subtitle is rendered with italics and the Ukrainian is not marked as unchecked; \"Hold the roof\" is a loose match for «Підпирайте дах» (literally \"prop up the roof\")."
     },
     {
       "rule": "R15",
-      "score": 8,
-      "reason": "Uses only the facts given: armour on the bridges and the ambush starting. Nothing invented, and no numbers or units added. The line does not say the anti-tank teams are firing, which is the key moment of the task. It is advice-neutral and gives no order."
+      "score": 6,
+      "reason": "Uses only given facts (armour, ambush) and invents no numbers or units. But it is thin: it omits that the armour is on the road bridges and that anti-tank teams are firing. \"Armour in the gallery\" is metaphor, and \"Hold the roof\" gives an instruction rather than clear advice tied to the ambush."
     }
   ],
-  "overall": 7.71,
-  "rules_counted": 14,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "overall": 7.92,
+  "rules_counted": 12,
+  "rules_na": [
+    "R2",
+    "R5",
+    "R10"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

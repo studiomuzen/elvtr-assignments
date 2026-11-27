@@ -2,81 +2,86 @@
   "rules": [
     {
       "rule": "R1",
-      "score": 7,
-      "reason": "Vasyl addresses «Командире» and the battalion is implied, but neither Likhtar nor the Lanterns appears; acceptable in a single line, yet nothing positively identifies the unit."
+      "score": 9,
+      "reason": "Uses correct forms: «Ліхтар» / \"Likhtar\" as addressee, Miner as caller, and calls the player \"Commander\". Natural and correct."
     },
     {
       "rule": "R2",
       "score": "n/a",
-      "reason": "No higher command appears in the line, so Regiment is not needed and nothing is violated."
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R3",
       "score": 8,
-      "reason": "No 'Guards' or 'Separate'. The unit is not named at all, so there is no plain naming, but nothing is wrong."
+      "reason": "No \"Guards\" or \"Separate\"; the unit is named only by call sign Likhtar. Plain and correct, but the unit is named minimally."
     },
     {
       "rule": "R4",
       "score": 9,
-      "reason": "The motto is absent and no slogan replaces it; the line is plain."
+      "reason": "No motto and no slogan-like substitute. \"Watch the roof\" is a practical foreman phrase, not a motto paraphrase."
     },
     {
       "rule": "R5",
       "score": "n/a",
-      "reason": "Sparrow does not speak in this task; only Vasyl does."
+      "reason": "n/a by fixed rule: subject 'sparrow_speaks' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R6",
-      "score": 8,
-      "reason": "Calls the player 'commander', is level and dry, and uses a mine-foreman word ('зміну'/'shift'), with no heroics. Ukrainian count is 7 words (Командире, броня на мостах, Протитанкові почали зміну), which is within 3-9. The humour is very faint: it is more of a metaphor than grim irony, and the line is a split into two sentences."
+      "score": 7,
+      "reason": "Short, level, calls the player \"commander\", uses a mine-foreman word (\"roof\"), no heroics or promises. But the Ukrainian line is about 11 words (over the 3-9 limit) and the dry/ironic humour is faint: \"Тримайте дах\" is advice, not clearly a joke."
     },
     {
       "rule": "R7",
       "score": 9,
-      "reason": "Only neutral word 'броня'/'armour'; no insults, which is allowed and correctly placed."
+      "reason": "Neutral wording only (\"armour\"); no insults, no nationality words."
     },
     {
       "rule": "R8",
       "score": 9,
-      "reason": "Plain, concrete, no gloating, gore or heroics, no civilians. 'Started their shift' is a mild, unflorid metaphor for opening fire."
+      "reason": "Plain, concrete, no gloating, gore, or heroics; no civilians. Short sentences."
     },
     {
       "rule": "R9",
-      "score": 6,
-      "reason": "'On the bridges' follows the task's wording but names no place; Soborny Bridge or the Skhidna road would be more precise, and the plural 'bridges' is only as given. Generic where a place could be used."
+      "score": 7,
+      "reason": "\"On the bridges\" matches the task, but it is generic: the Soborny Bridge or the Skhidna road is not named. Nothing is wrong, but it is less precise than it could be."
     },
     {
       "rule": "R10",
-      "score": 8,
-      "reason": "No weapons named, so nothing invented; 'armour' is generic but matches the task. Cannot earn 9-10 since no listed weapon is correctly attributed."
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'named_weapon_or_vehicle' is absent from the task (style-rubric.md, Applicability)"
     },
     {
       "rule": "R11",
-      "score": 6,
-      "reason": "Short and plain, facts in a who-where order. But Vasyl speaks to the commander in person-to-person terms with no call sign opening or 'Over'/'out'; a line from the deputy commander may not need one, yet the radio form is not shown."
+      "score": 8,
+      "reason": "Caller first (\"Likhtar, this is Miner\"), then who/where/what, no filler. But there is no \"Over\"/\"out\" (no reply is expected, so \"out\" would have fit), and for an alert at the moment of ambush the line has four sentences. The alert-length cap (8-9 words) is exceeded: about 17 English words."
     },
     {
       "rule": "R12",
-      "score": 8,
-      "reason": "English subtitle is 12 words, fine for an alert-type line that is 'as short as the line allows'; it is slightly long for an 8-9 word alert limit (12 words versus 8-9)."
+      "score": 5,
+      "reason": "The task asks for ONE short radio line; the English is about 17 words. If measured against the alert limit (8-9 words) it is roughly 90% over; if measured as a short line with no stated cap it is acceptable. Counted as a partly-met slip."
     },
     {
       "rule": "R13",
       "score": 9,
-      "reason": "States 'Tense (day 5)', which is correct for day 5, and the delivery note (level, dry, quick pace, edge in the clipped phrasing, no shout) matches urgency as pace and edge, not volume."
+      "reason": "States tense (day 5); the delivery note matches: even, quick, slight edge, no raised voice. Urgency is carried by pace and edge, and the words are plain."
     },
     {
       "rule": "R14",
-      "score": 8,
-      "reason": "Ukrainian line and English subtitle pair one to one in the requested format. «Командире»/'Commander' is correct. There are no call signs to check, and the single line fits a one-to-one pair; the subtitle is in italics, a small format point."
+      "score": 9,
+      "reason": "Ukrainian line paired with an English subtitle, matching sentence by sentence, with correct call-sign forms (Ліхтар/Likhtar, Шахтар/Miner)."
     },
     {
       "rule": "R15",
       "score": 9,
-      "reason": "Uses only the facts given: armour on the bridges, anti-tank teams opening fire. Nothing invented and no promise; it states the situation rather than giving an order, though it offers no advice."
+      "reason": "Uses only the given facts: armour on the road bridges, anti-tank teams firing. Nothing invented (no numbers, no units, no Gepard). Vasyl gives short advice (\"Watch the roof\"), not an order."
     }
   ],
-  "overall": 8.0,
-  "rules_counted": 13,
-  "overall_method": "mean of numeric rule scores; n/a rules excluded; computed in Python"
+  "overall": 8.17,
+  "rules_counted": 12,
+  "rules_na": [
+    "R2",
+    "R5",
+    "R10"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
 }

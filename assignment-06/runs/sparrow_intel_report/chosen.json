@@ -1,0 +1,18 @@
+{
+  "task": "sparrow_intel_report",
+  "scores_by_round": [
+    7.23,
+    8.31,
+    8.77
+  ],
+  "rounds_run": 3,
+  "stop_reason": "overall >= 8.5",
+  "chosen_round": 3,
+  "chosen_overall": 8.77,
+  "chosen_why": "highest overall (8.77); it is also the last round",
+  "rules_na_every_round": [
+    "R2",
+    "R6"
+  ],
+  "rules_counted": 13
+}

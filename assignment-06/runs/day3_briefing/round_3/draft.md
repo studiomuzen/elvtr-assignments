@@ -1,23 +1,18 @@
-**DAY 3: "GUNS FROM NINE"**
+**SPARROW – Day 3: "Guns from nine"**
 
-**SPARROW:**
-Ліхтар, я Горобець. О дев'ятій почнеться обстріл.
-
+«Ліхтар, це Горобець. Обстріл починається о дев'ятій.»
 *Likhtar, this is Sparrow. The barrage starts at nine.*
 
-**SPARROW:**
-Потім зі сходу, по Східній дорозі, піде колона: шість піхотних відділень, дві БМП-3М, попереду Т-72Б3.
+«Потім зі сходу по Східній дорозі йде колона. Шість піхотних відділень, дві БМП-3М.»
+*Then a column comes from the east along the Skhidna road. Six infantry squads, two BMP-3Ms.*
 
-*Then a column comes from the east along the Skhidna road: six infantry squads, two BMP-3Ms, a T-72B3 in front.*
+«Попереду їхній перший танк, Т-72Б3.»
+*Their first tank, a T-72B3, leads.*
 
-**SPARROW:**
-Наша лінія: передовий окоп на східному березі. Нічна колона привезла нам танк. Один.
+«Наша лінія: передова траншея на східному березі. Уночі конвой привіз нам власний танк.»
+*Our line is the forward trench on the east bank. The night convoy brought us a tank of our own.*
 
-*Our line is the forward trench on the east bank. The night convoy brought us a tank. One.*
+«Хмарно, сухо. Однією проблемою менше. Горобець, кінець зв'язку.»
+*Overcast, dry. One problem fewer. Sparrow out.*
 
-**SPARROW:**
-Хмарно, сухо. Їм не потрібна дозвіл на постріл, нам потрібен. Горобець, кінець зв'язку.
-
-*Overcast, dry. Nothing to hide behind but the trench itself. Sparrow out.*
-
-**Delivery:** Tense (day 3). Sparrow speaks at a brisk pace, flat and clipped, with a dry edge; no raised voice, times and numbers first.
+Delivery: Tense (day 3). Clipped and level, quick pace, no raised voice. The dry edge sits in the flat understatement of the last line. A short pause after "at nine" and after the T-72B3, then flat and final on "Sparrow out."
