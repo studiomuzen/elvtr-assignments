@@ -1,0 +1,12 @@
+{
+ "audio": "brief_d03_sparrow",
+ "note": "Assignment 7 pipeline run: lines from the style loop, audio from ElevenLabs, cue times proportional to line length. Ukrainian unchecked by a native speaker. Delivery: Tense (day 3). Clipped and flat, times and numbers first, steady pace with no raised voice, a dry edge on the last weather line.",
+ "cues": [
+  {"start_s": 0.2, "end_s": 2.1, "uk": "Ліхтар, це Горобець.", "en": "Likhtar, this is Sparrow."},
+  {"start_s": 2.25, "end_s": 5.19, "uk": "О дев'ятій починається обстріл.", "en": "At nine, the barrage starts."},
+  {"start_s": 5.34, "end_s": 14.44, "uk": "Після нього зі сходу, дорогою Східна, йде колона: шість піхотних відділень, дві БМП-3М і Т-72Б3.", "en": "After it, a column comes from the east along the Skhidna road: six infantry squads, two BMP-3Ms and a T-72B3."},
+  {"start_s": 14.59, "end_s": 21.23, "uk": "Це їхній перший танк. Наша лінія: передова траншея на східному березі.", "en": "It is their first tank. Our line is the forward trench on the east bank."},
+  {"start_s": 21.38, "end_s": 26.98, "uk": "Нічна колона привезла нам власний танк. Небо похмуре, сухо.", "en": "The night convoy brought us a tank of our own. Overcast and dry."},
+  {"start_s": 27.13, "end_s": 29.5, "uk": "Горобець, кінець зв'язку.", "en": "Sparrow out."}
+ ]
+}

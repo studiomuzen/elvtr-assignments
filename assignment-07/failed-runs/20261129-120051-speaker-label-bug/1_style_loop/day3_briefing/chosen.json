@@ -1,0 +1,17 @@
+{
+  "task": "day3_briefing",
+  "scores_by_round": [
+    5.92,
+    8.85
+  ],
+  "rounds_run": 2,
+  "stop_reason": "overall >= 8.5",
+  "chosen_round": 2,
+  "chosen_overall": 8.85,
+  "chosen_why": "highest overall (8.85); it is also the last round",
+  "rules_na_every_round": [
+    "R2",
+    "R6"
+  ],
+  "rules_counted": 13
+}

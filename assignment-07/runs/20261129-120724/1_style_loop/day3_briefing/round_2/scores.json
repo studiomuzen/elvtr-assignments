@@ -1,0 +1,86 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 8,
+      "reason": "Opens with «Ліхтарю, це Горобець» / \"Likhtar, this is Sparrow\", so the battalion is addressed by its call sign. The Ukrainian vocative is acceptable. The battalion is never named as the Lanterns, which would not be natural here anyway."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R3",
+      "score": 9,
+      "reason": "No \"Guards\" or \"Separate\", and no honorific wording. The unit is addressed plainly as Likhtar."
+    },
+    {
+      "rule": "R4",
+      "score": 9,
+      "reason": "The motto does not appear, and no slogan stands in for it. The draft stays plain and factual."
+    },
+    {
+      "rule": "R5",
+      "score": 8,
+      "reason": "Call sign, a clipped factual style, a time and numbers, and the closing \"Sparrow out\" are all there. The dry edge in \"Something is dry, at least\" fits, and she is never cheerful and never says \"heroes\". Minor slips: the opening \"Day three briefing\" is filler, and the weather joke is a little soft. She does not say where the road is cut."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only neutral wording: \"their artillery\" and \"their first tank\". There are no insults and no nationality words."
+    },
+    {
+      "rule": "R8",
+      "score": 8,
+      "reason": "Grounded and concrete, with no gloating, gore or heroics. The weather quip \"Something is dry, at least\" is mild and is not about loss."
+    },
+    {
+      "rule": "R9",
+      "score": 7,
+      "reason": "\"The main road\" is used instead of the named Skhidna road. The forward trench and the east bank are correct. The Sulyna and Soborny Bridge are not mentioned, so the place naming is not precise."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "BMP-3M and T-72B3 are both on the list and correctly attributed to the enemy. Our own tank is left unnamed, which is safe."
+    },
+    {
+      "rule": "R11",
+      "score": 8,
+      "reason": "Caller first with \"Likhtar, this is Sparrow\", then the facts, closing with \"Sparrow out\", which is correct because no reply is expected. The lines are short. Weaknesses: the \"Day three briefing\" filler, and the weather line is not radio fact."
+    },
+    {
+      "rule": "R12",
+      "score": 9,
+      "reason": "The English subtitles total about 69 words, at the very top of the 46-69 limit but within it."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "The level is stated as Tense (day 3). The delivery note matches the day: clipped, steady pace, no raised voice, with the edge in pace and not in the words."
+    },
+    {
+      "rule": "R14",
+      "score": 8,
+      "reason": "Ukrainian and English are paired line by line with correct call-sign forms (Горобець / Sparrow, Ліхтарю / Likhtar). One small slip: the Ukrainian opening uses the vocative \"Ліхтарю, це Горобець\" where «Ліхтар, я Горобець» is expected."
+    },
+    {
+      "rule": "R15",
+      "score": 8,
+      "reason": "All given facts are used: the nine o'clock barrage, six squads, two BMP-3M, a T-72B3, the forward trench on the east bank, our convoy tank, and the weather. The Gepard is not mentioned. Slight additions: \"artillery\" for the barrage and \"їхній перший танк\" are added or interpreted detail. Sparrow stays on threat and does not give orders."
+    }
+  ],
+  "overall": 8.38,
+  "rules_counted": 13,
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
+}

@@ -1,0 +1,45 @@
+{
+ "started": "2026-11-29 12:00:51",
+ "task": "day3_briefing",
+ "day": 3,
+ "write": {
+  "seconds": 295,
+  "model_calls": 4,
+  "tokens": 26476,
+  "cost_usd_reported_by_cli": 0.135,
+  "scores_by_round": [
+   5.92,
+   8.85
+  ],
+  "chosen_round": 2,
+  "chosen_overall": 8.85
+ },
+ "voice": {
+  "seconds": 42,
+  "agent_tokens": 530893,
+  "agent_cost_usd_reported_by_cli": 0.2460512,
+  "agent_turns": 10,
+  "elevenlabs": {
+   "generation_id": "7SQTA6GBb4ttiHx8PAzZ",
+   "model": "eleven_v4",
+   "characters_before": 288,
+   "characters_after": 288,
+   "credits_reported": 312
+  },
+  "voice_id": "4m9JlYe3SXVOj4qPhtRN",
+  "characters_sent": 312,
+  "audio_seconds": 25.28
+ },
+ "data": {
+  "cue_file": "3_data/brief_d03_subs.json",
+  "cues": 5,
+  "track_seconds": 25.18,
+  "timing": "proportional to line length over the audio"
+ },
+ "check": {
+  "problems": [],
+  "installed": null
+ },
+ "seconds_total": 342,
+ "ok": true
+}

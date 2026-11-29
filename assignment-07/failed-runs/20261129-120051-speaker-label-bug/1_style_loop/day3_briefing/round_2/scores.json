@@ -1,0 +1,86 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 9,
+      "reason": "The briefing opens \"Likhtar, this is Sparrow.\" with the correct call sign. It never names the battalion otherwise, which is acceptable in a radio line."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R3",
+      "score": 9,
+      "reason": "No \"Guards\" or \"Separate\", and no honorifics. The unit appears only as Likhtar."
+    },
+    {
+      "rule": "R4",
+      "score": 9,
+      "reason": "The motto is absent and nothing slogan-like replaces it. The text is plain facts."
+    },
+    {
+      "rule": "R5",
+      "score": 7,
+      "reason": "Sparrow gives her call sign, puts the time first (\"Barrage at nine\"), uses numbers, and closes with \"Sparrow out.\" The dry edge is thin: \"Overcast, dry.\" is neutral and nothing else carries any irony."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "The enemy is never insulted and no nationality word is used, only neutral wording (\"a column comes from the east\"). This is fully compliant."
+    },
+    {
+      "rule": "R8",
+      "score": 9,
+      "reason": "Short, concrete sentences with no gloating, gore, heroics or civilians. The tone is respectful and grounded."
+    },
+    {
+      "rule": "R9",
+      "score": 9,
+      "reason": "The Skhidna road, \"forward trench on the east bank\" and \"from the east\" are all precise and correct. The river Sulyna is not named, but this is not required."
+    },
+    {
+      "rule": "R10",
+      "score": 10,
+      "reason": "Only BMP-3M and T-72B3 are named, both on the list and correctly attributed to the attackers. \"One tank of our own\" is left generic, which is safe."
+    },
+    {
+      "rule": "R11",
+      "score": 9,
+      "reason": "Call sign first, then who, where and how many, with no filler. It closes with \"Sparrow out\" (кінець зв'язку), correct since no reply is expected. The weather tacked on just before the sign-off is a tiny extra."
+    },
+    {
+      "rule": "R12",
+      "score": 9,
+      "reason": "The English subtitle is about 49 words (7+20+9+9+4), inside the 46-69 range for a 20-30 second briefing."
+    },
+    {
+      "rule": "R13",
+      "score": 9,
+      "reason": "It states \"Tense (day 3)\". The delivery note is quicker pace with a level voice and no added feeling, which matches the day. The words themselves stay plain."
+    },
+    {
+      "rule": "R14",
+      "score": 9,
+      "reason": "Each Ukrainian line is paired one to one with an English subtitle. Call signs take the Ukrainian forms (Ліхтар, Горобець) in the Ukrainian lines and Likhtar and Sparrow in the subtitles. No \"Sosna\" slip."
+    },
+    {
+      "rule": "R15",
+      "score": 8,
+      "reason": "Every given fact is used correctly: barrage at nine, six squads, two BMP-3M, T-72B3, forward trench on the east bank, the night convoy's tank, and the weather. Nothing is invented and the Gepard is not mentioned. The tank is not explicitly marked as their first, and the briefing does not say what matters today."
+    }
+  ],
+  "overall": 8.85,
+  "rules_counted": 13,
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
+}

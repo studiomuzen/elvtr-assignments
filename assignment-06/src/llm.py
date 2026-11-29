@@ -28,6 +28,11 @@ def _cli(system, prompt, timeout):
         data = json.loads(r.stdout)
         if data.get("is_error"):
             raise RuntimeError(str(data.get("result"))[:300])
+        log = os.environ.get("A6_USAGE_LOG")  # optional: one JSON line per call (tokens, cost, time) for cost reports
+        if log:
+            with open(log, "a", encoding="utf-8") as f:
+                f.write(json.dumps({"usage": data.get("usage"), "total_cost_usd": data.get("total_cost_usd"),
+                                    "duration_ms": data.get("duration_ms")}) + "\n")
         return data["result"]
 
 

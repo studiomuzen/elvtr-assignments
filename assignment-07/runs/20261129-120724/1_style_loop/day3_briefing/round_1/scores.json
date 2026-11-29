@@ -1,0 +1,86 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 4,
+      "reason": "The battalion is never named. There is no \"Likhtar\", \"the Lanterns\" or 3rd Battalion. It opens with a generic \"Attention, everyone.\", where \"Likhtar, this is Sparrow.\" would be natural."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R3",
+      "score": 7,
+      "reason": "No \"Guards\" or \"Separate\". The unit is only referred to as \"we\" and \"our\", never named in plain terms."
+    },
+    {
+      "rule": "R4",
+      "score": 8,
+      "reason": "The motto is absent and there is no slogan in its place. \"We hold it.\" is plain, not a speech."
+    },
+    {
+      "rule": "R5",
+      "score": 4,
+      "reason": "Clipped and factual, but there is no \"Likhtar, this is Sparrow.\" opening and no \"Sparrow out.\" There is no dry edge. \"We have armor now.\" and \"Get ready.\" are flat and generic. The time is not placed first in a crisp way (\"At nine hundred\")."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R7",
+      "score": 8,
+      "reason": "Only the neutral \"the enemy\" («ворог») and \"their\". There are no insults. «противник» would be the guide's default, so this is a marginal difference."
+    },
+    {
+      "rule": "R8",
+      "score": 8,
+      "reason": "Plain, grounded, concrete sentences with no gloating, gore, heroics or civilians. \"Visibility is good\" is neutral."
+    },
+    {
+      "rule": "R9",
+      "score": 6,
+      "reason": "The forward trench on the east bank and the east direction are correct. The road is called only \"the main road\" rather than the Skhidna road. The Sulyna is not named."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "Only BMP-3M and T-72B3 are named, both real, listed and correctly attributed as enemy vehicles. \"A tank of our own\" is generic and fine."
+    },
+    {
+      "rule": "R11",
+      "score": 4,
+      "reason": "Not in radio form. There is no call-sign opening, no \"Over\" or \"out\", and it opens with \"Attention, everyone.\" Facts are in a sensible order, but \"At nine hundred … start at nine sharp\" is redundant filler."
+    },
+    {
+      "rule": "R12",
+      "score": 6,
+      "reason": "The English subtitles total about 78 words against a limit of 46 to 69. That is roughly 13% over, and the guns-at-nine point is stated twice."
+    },
+    {
+      "rule": "R13",
+      "score": 5,
+      "reason": "The Delivery line says \"Urgency high, controlled\". Day 3 is tense, and \"high\" is not the guide's level name. The delivery itself (clipped, no shouting) fits the day. Ending \"like an order\" and dropping quiet are slightly off the \"pace and edge\" guidance."
+    },
+    {
+      "rule": "R14",
+      "score": 6,
+      "reason": "Ukrainian lines are paired one to one with English subtitles. No call signs appear, so the forms are not shown. The subtitle \"At nine hundred\" mistranslates «О дев'ятій нуль-нуль» (nine hundred hours), and the guns line is padded."
+    },
+    {
+      "rule": "R15",
+      "score": 6,
+      "reason": "All given facts are used: barrage at nine, six squads, two BMP-3M, T-72B3, forward trench on the east bank, and our new tank. It adds \"Visibility is good\", which the task does not give, and \"We have armor now\". \"We hold it\" and \"Get ready\" lean toward orders rather than Sparrow's threat-only role."
+    }
+  ],
+  "overall": 6.23,
+  "rules_counted": 13,
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
+}

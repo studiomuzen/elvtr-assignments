@@ -1,0 +1,617 @@
+{
+ "generated": "2026-11-29 12:10",
+ "first_message": "2026-10-30",
+ "last_message": "2026-11-29",
+ "total": {
+  "calls": 46223,
+  "tokens": 8488451975,
+  "out": 50816161,
+  "cost": 2925.434844624997,
+  "unpriced_calls": 2969,
+  "unpriced_tokens": 1073308303
+ },
+ "by_model": {
+  "claude-fable-5-1": {
+   "calls": 2209,
+   "tokens": 1011446380,
+   "out": 3022656,
+   "cost": 0.0,
+   "unpriced_calls": 2209,
+   "unpriced_tokens": 1011446380
+  },
+  "claude-fable-5-2": {
+   "calls": 5765,
+   "tokens": 2214220770,
+   "out": 6364040,
+   "cost": 1000.3790820000005,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "claude-sonnet-5-5": {
+   "calls": 22727,
+   "tokens": 2676781554,
+   "out": 24700181,
+   "cost": 789.122802900003,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "claude-haiku-5-5": {
+   "calls": 688,
+   "tokens": 49156766,
+   "out": 1219105,
+   "cost": 0.12220292499999999,
+   "unpriced_calls": 649,
+   "unpriced_tokens": 48250161
+  },
+  "claude-opus-5-5": {
+   "calls": 14723,
+   "tokens": 2523234743,
+   "out": 15410727,
+   "cost": 1135.8107568000016,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "claude-opus-4-7": {
+   "calls": 111,
+   "tokens": 13611762,
+   "out": 99452,
+   "cost": 0.0,
+   "unpriced_calls": 111,
+   "unpriced_tokens": 13611762
+  }
+ },
+ "by_agent": {
+  "hq (main session)": {
+   "calls": 9299,
+   "tokens": 3949062395,
+   "out": 9428576,
+   "cost": 1138.2561182000002,
+   "unpriced_calls": 2224,
+   "unpriced_tokens": 1011543678
+  },
+  "integrator": {
+   "calls": 2923,
+   "tokens": 158335266,
+   "out": 1277310,
+   "cost": 53.72663920000004,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "writer": {
+   "calls": 133,
+   "tokens": 7692097,
+   "out": 267703,
+   "cost": 5.4134033000000015,
+   "unpriced_calls": 8,
+   "unpriced_tokens": 393732
+  },
+  "animator-2": {
+   "calls": 570,
+   "tokens": 53937236,
+   "out": 572604,
+   "cost": 21.942304400000012,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "forge-movement": {
+   "calls": 1456,
+   "tokens": 180004128,
+   "out": 1619552,
+   "cost": 67.10542480000004,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "ledger-2": {
+   "calls": 809,
+   "tokens": 100387313,
+   "out": 1394046,
+   "cost": 57.307799599999996,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "sim": {
+   "calls": 963,
+   "tokens": 79312650,
+   "out": 1065095,
+   "cost": 29.06499889999995,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "forge-ui": {
+   "calls": 2698,
+   "tokens": 320087852,
+   "out": 3254063,
+   "cost": 110.81991584999987,
+   "unpriced_calls": 10,
+   "unpriced_tokens": 516571
+  },
+  "forge-combat": {
+   "calls": 1223,
+   "tokens": 149684754,
+   "out": 1319035,
+   "cost": 42.838716199999965,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "style": {
+   "calls": 1315,
+   "tokens": 106368266,
+   "out": 1268819,
+   "cost": 63.71687399999989,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "general-purpose": {
+   "calls": 1725,
+   "tokens": 284318074,
+   "out": 2229351,
+   "cost": 146.75793625000014,
+   "unpriced_calls": 99,
+   "unpriced_tokens": 12467340
+  },
+  "saboteur": {
+   "calls": 2652,
+   "tokens": 265802889,
+   "out": 2315301,
+   "cost": 70.94149219999984,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "archivist": {
+   "calls": 286,
+   "tokens": 22289962,
+   "out": 264341,
+   "cost": 7.1993972999999984,
+   "unpriced_calls": 12,
+   "unpriced_tokens": 629539
+  },
+  "Explore": {
+   "calls": 124,
+   "tokens": 14677650,
+   "out": 60369,
+   "cost": 2.896315700000001,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "animator": {
+   "calls": 1598,
+   "tokens": 187751680,
+   "out": 1813839,
+   "cost": 73.008355175,
+   "unpriced_calls": 12,
+   "unpriced_tokens": 442605
+  },
+  "forge": {
+   "calls": 9579,
+   "tokens": 1175375499,
+   "out": 10655348,
+   "cost": 562.7530459999962,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "forge-drones": {
+   "calls": 426,
+   "tokens": 38353887,
+   "out": 452505,
+   "cost": 14.21596145,
+   "unpriced_calls": 5,
+   "unpriced_tokens": 245978
+  },
+  "painter": {
+   "calls": 3550,
+   "tokens": 462521498,
+   "out": 4706854,
+   "cost": 206.81871929999988,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "ledger": {
+   "calls": 608,
+   "tokens": 41849892,
+   "out": 936472,
+   "cost": 2.283709225000001,
+   "unpriced_calls": 499,
+   "unpriced_tokens": 36220028
+  },
+  "sonic": {
+   "calls": 844,
+   "tokens": 428457824,
+   "out": 1102900,
+   "cost": 74.88187260000007,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "cartographer": {
+   "calls": 631,
+   "tokens": 70485093,
+   "out": 842843,
+   "cost": 18.545494500000014,
+   "unpriced_calls": 24,
+   "unpriced_tokens": 4062718
+  },
+  "cartographer-2": {
+   "calls": 202,
+   "tokens": 14374972,
+   "out": 208992,
+   "cost": 5.442213999999999,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "research": {
+   "calls": 1024,
+   "tokens": 77352646,
+   "out": 1519184,
+   "cost": 35.142225599999996,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "janitor": {
+   "calls": 4,
+   "tokens": 89918,
+   "out": 1774,
+   "cost": 0.0023544499999999997,
+   "unpriced_calls": 3,
+   "unpriced_tokens": 72759
+  },
+  "sentry": {
+   "calls": 401,
+   "tokens": 56717499,
+   "out": 365021,
+   "cost": 26.570781199999992,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "voice": {
+   "calls": 8,
+   "tokens": 216109,
+   "out": 3594,
+   "cost": 0.13980109999999998,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "lore": {
+   "calls": 372,
+   "tokens": 39402898,
+   "out": 781447,
+   "cost": 26.89959570000001,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "hq": {
+   "calls": 125,
+   "tokens": 21451525,
+   "out": 341274,
+   "cost": 13.570910199999993,
+   "unpriced_calls": 14,
+   "unpriced_tokens": 2777022
+  },
+  "auditor": {
+   "calls": 79,
+   "tokens": 4941368,
+   "out": 85112,
+   "cost": 0.46028732499999997,
+   "unpriced_calls": 59,
+   "unpriced_tokens": 3936333
+  },
+  "painter-b": {
+   "calls": 234,
+   "tokens": 29163072,
+   "out": 258389,
+   "cost": 15.651437999999999,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "sonic-2": {
+   "calls": 296,
+   "tokens": 142527784,
+   "out": 337784,
+   "cost": 25.074466800000014,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "claude": {
+   "calls": 37,
+   "tokens": 3668010,
+   "out": 22072,
+   "cost": 4.729883199999999,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "playtest": {
+   "calls": 29,
+   "tokens": 1790269,
+   "out": 44592,
+   "cost": 1.2563929000000003,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  }
+ },
+ "by_day": {
+  "2026-10-30": {
+   "calls": 9,
+   "tokens": 286921,
+   "out": 1018,
+   "cost": 0.0,
+   "unpriced_calls": 9,
+   "unpriced_tokens": 286921
+  },
+  "2026-11-02": {
+   "calls": 2310,
+   "tokens": 312603934,
+   "out": 2635274,
+   "cost": 117.41457607500006,
+   "unpriced_calls": 356,
+   "unpriced_tokens": 103760133
+  },
+  "2026-11-03": {
+   "calls": 2107,
+   "tokens": 456649232,
+   "out": 2299916,
+   "cost": 85.78523800000002,
+   "unpriced_calls": 716,
+   "unpriced_tokens": 309987589
+  },
+  "2026-11-04": {
+   "calls": 976,
+   "tokens": 206669822,
+   "out": 1438078,
+   "cost": 35.98108059999998,
+   "unpriced_calls": 407,
+   "unpriced_tokens": 132957900
+  },
+  "2026-11-05": {
+   "calls": 4535,
+   "tokens": 998600670,
+   "out": 4926193,
+   "cost": 266.39487220000046,
+   "unpriced_calls": 1053,
+   "unpriced_tokens": 493136371
+  },
+  "2026-11-06": {
+   "calls": 200,
+   "tokens": 79125578,
+   "out": 267903,
+   "cost": 25.467316099999987,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-08": {
+   "calls": 254,
+   "tokens": 36028051,
+   "out": 250462,
+   "cost": 12.41573139999999,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-09": {
+   "calls": 2244,
+   "tokens": 721878459,
+   "out": 2315262,
+   "cost": 206.88505239999992,
+   "unpriced_calls": 24,
+   "unpriced_tokens": 4062718
+  },
+  "2026-11-10": {
+   "calls": 428,
+   "tokens": 60044760,
+   "out": 501780,
+   "cost": 26.296933500000005,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-11": {
+   "calls": 3194,
+   "tokens": 602014391,
+   "out": 3648772,
+   "cost": 223.64527379999956,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-12": {
+   "calls": 2968,
+   "tokens": 551281073,
+   "out": 4628083,
+   "cost": 237.9501768999993,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-13": {
+   "calls": 387,
+   "tokens": 51081904,
+   "out": 535258,
+   "cost": 46.62430990000002,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-14": {
+   "calls": 193,
+   "tokens": 66813097,
+   "out": 223975,
+   "cost": 31.728768999999993,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-15": {
+   "calls": 356,
+   "tokens": 51298918,
+   "out": 367535,
+   "cost": 41.2179175,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-16": {
+   "calls": 5945,
+   "tokens": 1353701087,
+   "out": 7320303,
+   "cost": 418.57778475,
+   "unpriced_calls": 31,
+   "unpriced_tokens": 4082277
+  },
+  "2026-11-17": {
+   "calls": 11992,
+   "tokens": 1910817430,
+   "out": 12940285,
+   "cost": 734.0486065250016,
+   "unpriced_calls": 287,
+   "unpriced_tokens": 21119032
+  },
+  "2026-11-18": {
+   "calls": 2769,
+   "tokens": 344089195,
+   "out": 2451299,
+   "cost": 137.8669936250002,
+   "unpriced_calls": 83,
+   "unpriced_tokens": 3842603
+  },
+  "2026-11-19": {
+   "calls": 992,
+   "tokens": 95024658,
+   "out": 686700,
+   "cost": 40.66782394999996,
+   "unpriced_calls": 3,
+   "unpriced_tokens": 72759
+  },
+  "2026-11-20": {
+   "calls": 952,
+   "tokens": 129398730,
+   "out": 820581,
+   "cost": 50.71397960000001,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-21": {
+   "calls": 664,
+   "tokens": 104126892,
+   "out": 496219,
+   "cost": 36.62891950000003,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-23": {
+   "calls": 1113,
+   "tokens": 129982713,
+   "out": 728489,
+   "cost": 44.98920649999996,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-24": {
+   "calls": 28,
+   "tokens": 2690484,
+   "out": 6779,
+   "cost": 1.4615049000000004,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-25": {
+   "calls": 908,
+   "tokens": 128162201,
+   "out": 669261,
+   "cost": 47.24018719999999,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-27": {
+   "calls": 596,
+   "tokens": 77570124,
+   "out": 593120,
+   "cost": 39.121583899999976,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-28": {
+   "calls": 48,
+   "tokens": 12803560,
+   "out": 17296,
+   "cost": 10.4034742,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "2026-11-29": {
+   "calls": 55,
+   "tokens": 5708091,
+   "out": 46320,
+   "cost": 5.9075326,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  }
+ },
+ "pipeline_agents": {
+  "lore": {
+   "calls": 372,
+   "tokens": 39402898,
+   "out": 781447,
+   "cost": 26.89959570000001,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "writer": {
+   "calls": 133,
+   "tokens": 7692097,
+   "out": 267703,
+   "cost": 5.4134033000000015,
+   "unpriced_calls": 8,
+   "unpriced_tokens": 393732
+  },
+  "sonic-2": {
+   "calls": 296,
+   "tokens": 142527784,
+   "out": 337784,
+   "cost": 25.074466800000014,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  },
+  "voice": {
+   "calls": 8,
+   "tokens": 216109,
+   "out": 3594,
+   "cost": 0.13980109999999998,
+   "unpriced_calls": 0,
+   "unpriced_tokens": 0
+  }
+ },
+ "pipeline_runs": {
+  "lore": 23,
+  "writer": 14,
+  "sonic-2": 6,
+  "voice": 1
+ },
+ "before": {
+  "days": "2026-11-11 to 2026-11-17",
+  "subagent_runs": 601,
+  "subagent_runs_using_opus_or_fable": 130,
+  "share_of_runs_using_opus_or_fable_pct": 21.6,
+  "subagent_calls_by_tier": {
+   "fable": 698,
+   "opus": 5601,
+   "sonnet": 14480,
+   "haiku": 336
+  },
+  "opus_share_of_subagent_calls_pct": 29.8,
+  "haiku_share_of_subagent_calls_pct": 1.6,
+  "tokens_per_subagent_run": 4846811,
+  "priced_cost_per_subagent_run_usd": 1.75,
+  "subagent_priced_cost_usd": 1049.34,
+  "all_priced_cost_usd": 1733.79,
+  "all_tokens": 4587007900
+ },
+ "after": {
+  "days": "2026-11-18 to 2026-11-24",
+  "subagent_runs": 224,
+  "subagent_runs_using_opus_or_fable": 0,
+  "share_of_runs_using_opus_or_fable_pct": 0.0,
+  "subagent_calls_by_tier": {
+   "fable": 0,
+   "opus": 0,
+   "sonnet": 5296,
+   "haiku": 92
+  },
+  "opus_share_of_subagent_calls_pct": 0.0,
+  "haiku_share_of_subagent_calls_pct": 1.7,
+  "tokens_per_subagent_run": 1679599,
+  "priced_cost_per_subagent_run_usd": 0.56,
+  "subagent_priced_cost_usd": 125.73,
+  "all_priced_cost_usd": 312.33,
+  "all_tokens": 805312672
+ }
+}

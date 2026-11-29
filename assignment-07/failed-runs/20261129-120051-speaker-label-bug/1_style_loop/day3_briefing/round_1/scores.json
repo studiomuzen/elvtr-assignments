@@ -1,0 +1,86 @@
+{
+  "rules": [
+    {
+      "rule": "R1",
+      "score": 4,
+      "reason": "The battalion is never identified. It opens with a generic \"Attention, everyone. Intelligence, morning briefing.\" and no \"Likhtar\" or Lanterns appears anywhere."
+    },
+    {
+      "rule": "R2",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'higher_command' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R3",
+      "score": 7,
+      "reason": "No \"Guards\" or \"Separate\" appears. The unit is not named in plain terms either, so this is only a clean absence."
+    },
+    {
+      "rule": "R4",
+      "score": 8,
+      "reason": "The motto is not used. \"Now we have something to answer with\" is a mild slogan-like line but not a paraphrase of the motto."
+    },
+    {
+      "rule": "R5",
+      "score": 4,
+      "reason": "There is no \"Likhtar, this is Sparrow.\" opening and no \"Sparrow out.\" It starts with the vague \"Attention, everyone.\" and has no dry edge. The delivery note adds \"grim confidence\", which is not her voice. It is clipped, but \"Visibility is good\" is padding."
+    },
+    {
+      "rule": "R6",
+      "score": "n/a",
+      "reason": "n/a by fixed rule: subject 'vasyl_speaks' is absent from the task (style-rubric.md, Applicability)"
+    },
+    {
+      "rule": "R7",
+      "score": 9,
+      "reason": "Only neutral wording is used (\"their guns\", \"their first tank\"). There are no insults or slurs."
+    },
+    {
+      "rule": "R8",
+      "score": 7,
+      "reason": "The tone is grounded with no gore or gloating. \"Now we have something to answer with\" leans slightly toward a morale line."
+    },
+    {
+      "rule": "R9",
+      "score": 6,
+      "reason": "The forward trench and east bank are correct. The route is the generic \"main road\" rather than the Skhidna road, and the Sulyna and Soborny Bridge are not named."
+    },
+    {
+      "rule": "R10",
+      "score": 9,
+      "reason": "The BMP-3M and T-72B3 are both on the list and correctly attributed to the enemy. Our own tank is left unnamed, which is safe."
+    },
+    {
+      "rule": "R11",
+      "score": 3,
+      "reason": "It has no callsign-first opening and no \"Over\" or \"out\". It reads as a spoken paragraph with filler such as \"Attention, everyone\" and \"Visibility is good\". Line 3 runs to 24 words."
+    },
+    {
+      "rule": "R12",
+      "score": 6,
+      "reason": "The English subtitle totals about 79 words against a 46-69 limit, roughly 15% over."
+    },
+    {
+      "rule": "R13",
+      "score": 3,
+      "reason": "Day 3 is tense, but the draft states \"High urgency, controlled\", which is the wrong level. The \"grim confidence\" note also drifts from pace-and-edge delivery."
+    },
+    {
+      "rule": "R14",
+      "score": 7,
+      "reason": "Ukrainian lines are paired one to one with English subtitles. No call signs appear in the lines, and the Delivery note is in English only. The Ukrainian of line 2 is redundant and the subtitle adds \"Their\" that the Ukrainian lacks."
+    },
+    {
+      "rule": "R15",
+      "score": 4,
+      "reason": "It invents \"Visibility is good\", which the task does not give. \"Don't rush, wait for the order\" is an order from Sparrow, where tactics should be Vasyl's advice. \"Now we have something to answer with\" implies an effect that was not given. The core facts (barrage at nine, six squads, two BMP-3M, T-72B3, forward trench, our tank) are present."
+    }
+  ],
+  "overall": 5.92,
+  "rules_counted": 13,
+  "rules_na": [
+    "R2",
+    "R6"
+  ],
+  "overall_method": "mean of numeric rule scores; n/a rules fixed by the task's subjects and excluded; computed in Python"
+}

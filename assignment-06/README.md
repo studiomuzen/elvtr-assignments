@@ -17,7 +17,7 @@ python3 src/run.py --threshold 8.5 --max-rounds 4 --out runs
 python3 src/run.py --summary-only        # rebuild runs/summary.md from runs/summary.json
 ```
 
-Model calls go through the Claude Code CLI in headless mode (`claude -p ... --model sonnet --output-format json`, no tools, run from an empty temporary directory so no project context leaks in). Set `A6_BACKEND=api` and `ANTHROPIC_API_KEY` to use the Messages API instead (model `claude-sonnet-5-5`, plain `urllib`); **this backend is implemented but was not exercised**, because no API key was available. Single entry point for the model: `call_model()` in `src/llm.py`, with a timeout and one retry.
+Model calls go through the Claude Code CLI in headless mode (`claude -p ... --model sonnet --output-format json`, no tools, run from an empty temporary directory so no project context leaks in). Set `A6_BACKEND=api` and `ANTHROPIC_API_KEY` to use the Messages API instead (model `claude-sonnet-5-5`, plain `urllib`); **this backend is implemented but was not exercised**, because no API key was available. Single entry point for the model: `call_model()` in `src/llm.py`, with a timeout and one retry. Set `A6_USAGE_LOG=<file>` to append each call's tokens, cost and time as one JSON line (added 29 Nov for Assignment 7's cost figures; it changes no behaviour).
 
 ## Architecture in brief
 
