@@ -7,7 +7,7 @@ Scope: the pipeline that puts spoken briefings into AMBUSH!: lines, voice, data 
 - `Assets/Resources/Data/campaign/days.json` has two fields per day: `briefing_audio` and `briefing_subs` (Day 1: `brief_d01_sparrow_A_veselyna`, `brief_d01_subs`; days 2 to 5: audio empty, `brief_d0N_subs`).
 - `VoiceSubs.Load` (`Assets/Scripts/Data/CampaignDaysConfig.cs`) reads `Resources/Audio/Voice/Staging/<name>.json` with `JsonUtility` into `{audio, cues[{start_s, end_s, uk, en, spoken}]}`.
 - `VoiceBits.cs` line 94 loads the audio clip with `Resources.Load<AudioClip>`. If the clip is missing the screen shows the cues on its own clock. No line of briefing text is in code.
-- The web demo zip (`docs/release/itch/Ambush-web-demo.zip`, 135 MB, built 25 Nov 18:15) was built after these files last changed (18 Nov). The itch page answered HTTP 200 today; which zip is live there was not checked by a tool, since Noah uploads by hand.
+- The web demo zip (`docs/release/itch/Ambush-web-demo.zip`, 135 MB, built 25 Nov 18:15) was built after these files last changed (18 Nov). The itch page answered HTTP 200 today. Noah, who uploads by hand, confirms the live build is this zip (`Ambush-web-demo.zip`, 25 Nov); no tool checked it.
 
 ## 2. What the pipeline produced that is in the build
 
