@@ -22,7 +22,7 @@
    game   days.json names the files; BriefingScreenUI / VoiceBits load them with Resources.Load at run time
 ```
 
-One command, from this folder: `./run_pipeline.sh` (options: `--no-voice`, `--reuse-lines <final.md>`, `--install <Unity project folder>`). It needs Python 3, the `claude` CLI logged in, ffmpeg, and the ElevenLabs MCP connector configured for the game repo folder (`AMBUSH_REPO`, default `~/Projects/ELVTR`). Nothing is copied into the game unless `--install` is given.
+One command, from this folder: `./run_pipeline.sh` (options: `--lang en|uk`, `--no-voice`, `--reuse-lines <final.md>`, `--install <Unity project folder>`). The default language is English: the lines are written in English, voiced with the same ElevenLabs voice on the multilingual model (`eleven_multilingual_v2`, so the voice keeps its Ukrainian accent), and the cue file carries the English line only; `--lang uk` gives the earlier Ukrainian voice with English subtitles. It needs Python 3, the `claude` CLI logged in, ffmpeg, and the ElevenLabs MCP connector configured for the game repo folder (`AMBUSH_REPO`, default `~/Projects/ELVTR`). Nothing is copied into the game unless `--install` is given.
 
 The run of 29 Nov 2026 is in [`runs/20261129-120724/`](runs/20261129-120724): three style rounds (6.23, 8.38, 8.69; round 3 returned), a 29.6 s recording, a six-cue file, all checks passed, **120 seconds** in total. [`run.json`](runs/20261129-120724/run.json) has the times, tokens and characters.
 
