@@ -63,6 +63,6 @@ This is the build that is live today.
 - Esc and Tab can behave differently inside a browser frame. Click the game first.
 - It is an early playtest version, so the balance is rough. Some on-screen hints may show keys that differ from the table above. The table is right.
 
-A newer build that fixes several of these is being tested and will replace the web demo when it passes.
+This page describes the build that is live at the link above. A newer build that fixes several of these issues is in testing.
 
 © Studio Muzen. All rights reserved.
