@@ -4,18 +4,18 @@ It runs in the browser, with no install. It works best in Chrome or Safari on a 
 
 ## What it is
 
-AMBUSH! is a real-time tactics game. You command a Ukrainian battalion defending the fictional town of Bilokamin. This web demo is the first four days of the defence. The town, the units and the people in the game are fictional.
+AMBUSH! is a real-time tactics game. You command a Ukrainian battalion defending the fictional town of Bilokamin. This web demo is the first four days of the defence. Everything in it is fictional.
 
 ## Goal
 
-Hold the town until the day's timer ends. You lose the day if the enemy holds your forward line in strength, holds the town centre for 60 seconds, or destroys the battalion. The soldiers and vehicles you keep alive carry over to the next day.
+Win by defeating every enemy wave, or when the attack stalls and the survivors withdraw. There is no timer. You lose if the enemy holds School Crossroads for 60 seconds with none of your units inside, or if your battalion is destroyed. A red countdown warns you. A unit inside the crossroads stops it.
 
 ## How a day works
 
 1. Listen to the briefing, then spend your supplies on soldiers, vehicles and drones.
-2. Place your units on the map, inside your deployment zone.
-3. Press **Begin Battle** (or Enter).
-4. The enemy comes in waves down the road and over the bridges. Give orders until the timer ends.
+2. **Place your squads.** They start at the HQ on the east side, about 300 m from School Crossroads. Press SPACE for the whole-map overview. It shows your units and a gold ring round the crossroads. Click a unit's chip in the bottom bar (or the unit), then right-click the ground where it should stand.
+3. Press **Begin Battle**.
+4. The enemy attacks. On Day 1 they come first from the south along Mill Lane, then from the north-west along Meadow Road. It is a hard fight.
 5. You see the result, and then the next day begins.
 
 ## Controls
@@ -24,45 +24,50 @@ Select a squad first. Orders go to the selected units.
 
 | Action | Control |
 |---|---|
-| Select | Left-click a unit, or drag a box. Shift adds. Tab picks the next squad |
+| Select | Click a unit's marker or chip, or drag a box. Tab picks the next squad |
+| Add a unit | Shift+click |
+| Control groups | Alt+1 to 0 saves a group. The number selects it. Press twice to centre the camera |
 | Move | Right-click the ground |
 | Attack | Right-click a visible enemy |
+| Garrison a building | Right-click it, or G then click it |
 | Attack-move | X, then click the map |
-| Garrison a building | G, then click the building |
 | Forward / Back | V / B |
 | Hold position | H |
 | Dig in (in the open only) | Z |
 | Conceal | C |
-| Retreat (the squad leaves the battle for that day) | R |
-| Hold fire / Fire at will | F |
-| Use a drone | 1 to 6, then left-click the target. Right-click cancels |
-| Move the camera | W A S D, the arrow keys, or the mouse at the screen edge |
+| Retreat (the squad leaves for that day) | R |
+| Fire at will, hold fire, vehicles only | F cycles |
+| Use a drone | Press its button or key (FPV: key 1), then left-click the map |
+| Move the camera | W A S D, arrow keys, or the screen edge |
 | Zoom / turn the camera | Mouse wheel / Q and E |
-| Battle map | Space |
+| Whole-map overview | Space |
 | Pause / menu | P / Esc |
 
 ## Five tips
 
-1. Start squads in cover or in buildings near the road and the bridges, not in the open.
-2. Hold fire (F) until the enemy is close, then open fire. Concealed squads are not seen until they shoot.
-3. Send the scout drone (key 3) to find the column, then use FPV drones (key 1) on the vehicles. You only get a few drones each day.
-4. Garrison (G) a building for protection and to fire from the windows.
-5. Do not retreat (R) lightly: that squad is gone for the day. Pull back with Back (B) before a squad is wiped out.
+1. Deploy first. Press SPACE, pick a chip, and right-click round School Crossroads. Begin with nobody there and two enemy BTRs drive in from the south. The day is lost in 1 minute 41 seconds.
+2. Cover both roads. Mill Lane (south) is hit first, Meadow Road (north-west) second. Put anti-tank teams where the roads enter the crossroads.
+3. Keep at least one squad inside the gold ring.
+4. Scout before you shoot. The scout drone shows which road the next wave is on.
+5. Hold fire (F) until they are close, and garrison buildings.
+
+## Fixed since the earlier version
+
+No firing at enemies you cannot see, scout drone launch and vision, markers above units, no bridge jams (the fighting has moved off the bridges), and vehicles no longer slide when hit.
 
 ## Known issues (honest list)
 
-This is the build that is live today.
-
-- Units sometimes fire at enemies inside the fog of war that you cannot see.
-- The scout drone may fail to launch with a left click. Press its key, then click again. A refused launch gives no message.
-- The scout reveals enemies only when it arrives, not along its route.
-- Unit markers can sit on top of the soldiers or vehicle, and they overlap when units bunch up.
-- Vehicles can get stuck or jitter at bridges.
-- The enemy advances in single file, so almost all the fighting funnels onto the bridges.
-- The opening shots have little sound and effect.
-- Esc and Tab can behave differently inside a browser frame. Click the game first.
-- It is an early playtest version, so the balance is rough. Some on-screen hints may show keys that differ from the table above. The table is right.
-
-This page describes the build that is live at the link above. A newer build that fixes several of these issues is in testing.
+- The spoken briefings were recorded for an older version. Sparrow describes an attack from the east and a time limit, and the subtitles match.
+- The minimap does not move the camera. Use SPACE.
+- Enemy squads sometimes bunch up or string out.
+- Tanks may stop closer to your anti-tank teams than they should. Vehicles can bunch on a road.
+- A heavy tank ordered to turn right round pauses for some seconds.
+- Roster chips and unit-card text are small in the embed. Use the fullscreen button.
+- In a browser, Ctrl+1 to 8 (Cmd on a Mac) switches tabs. Use Alt+number for groups.
+- On a Mac, Ctrl+click is a right click. Use Shift+click to add units. Ctrl+click and Cmd+click may also work.
+- The first click on the page only gives the game the keyboard.
+- A left click on empty ground with a squad selected gives a move order.
+- Day 1 is hard and the balance is rough. This is an early playtest version.
+- Only Day 1 was played through in testing. Days 2 to 4 are less tested.
 
 © Studio Muzen. All rights reserved.
